@@ -56,6 +56,7 @@ from flask import Flask, render_template
 from flask_socketio import SocketIO
 import paho.mqtt.client as mqtt
 import json
+import os
 
 # ── App Setup ──────────────────────────────────────────────────────────────────
 # Flask is the web server; SocketIO enables real-time push to the browser.
@@ -66,7 +67,7 @@ socketio = SocketIO(app, cors_allowed_origins="*")
 # ── MQTT Configuration ─────────────────────────────────────────────────────────
 # Update PI_IP_ADDRESS if Raspberry Pi gets a new IP on the network.
 # MQTT_TOPIC must match what the Pi is publishing to.
-PI_IP_ADDRESS = "10.42.0.1"       # Pi IP (hotspot gateway address) 
+PI_IP_ADDRESS = os.environ.get("PI_IP", "10.42.0.1")  # Pi IP (hotspot gateway). Override: set PI_IP=10.12.194.1 for USB
 MQTT_PORT     = 1883              # Default MQTT port (no TLS)
 MQTT_TOPIC    = "pedal"            # Main telemetry topic — change to match Pi config
 

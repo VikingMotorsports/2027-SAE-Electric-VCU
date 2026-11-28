@@ -44,3 +44,7 @@ assembly
 cad
 fabrication
 archive
+
+# Python
+venv/
+__pycache__/

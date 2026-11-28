@@ -6,7 +6,7 @@
   PURPOSE:
     This file defines the structure and layout of the dashboard webpage.
     It is a Jinja2 template, meaning Flask (dashboard.py) renders it on the
-    server before sending it to the browser. The {{ url_for(...) }} expressions
+    server before sending it to the browser. The url_for(...) tag expressions
     are Jinja2 syntax — Flask replaces them with real file paths at runtime.
 
   HOW THIS FILE FITS IN THE STACK:
@@ -70,7 +70,7 @@
        ══════════════════════════════════════════════════════════════════ -->
   <header>
 
-    <!-- PSU logo image. {{ url_for(...) }} generates the correct path to
+    <!-- PSU logo image. the url_for(...) tag generates the correct path to
          the file inside the Flask /static/images/ folder.
          alt="PSU Logo" is the accessibility text shown if the image fails to load. -->
     <img src="{{ url_for('static', filename='images/psu_logo.png') }}" alt="PSU Logo" class="psu-logo" />
@@ -311,7 +311,7 @@
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 
   <!--
-    Our dashboard logic. {{ url_for(...) }} resolves to /static/dashboard.js.
+    Our dashboard logic. the url_for(...) tag resolves to /static/dashboard.js.
     This is the last script loaded so it can safely reference both libraries above
     and all HTML elements defined earlier in the page.
   -->

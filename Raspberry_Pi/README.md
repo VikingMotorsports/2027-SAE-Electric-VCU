@@ -124,6 +124,110 @@ From the desktop you can also set up Wi-Fi with the network icon in the taskbar.
 
 ---
 
+## Software Setup (MQTT Broker and Driver Display)
+
+The Pi runs the **MQTT broker** (Mosquitto). The driver display publishes pedal data to it, and the pit display software on the pit computer subscribes to it. Do this once on every new SD card. All commands run on the Pi. The Pi needs internet (see [Getting the Pi Online](#getting-the-pi-online)).
+
+### 1. Clone the Repo
+
+```bash
+cd ~/Desktop
+git clone https://github.com/VikingMotorsports/2027-SAE-Electric-VCU.git
+cd 2027-SAE-Electric-VCU
+git checkout <branch>        # e.g. P1
+```
+
+### 2. Install the MQTT Broker and System Packages
+
+```bash
+sudo apt update
+sudo apt install -y mosquitto mosquitto-clients python3-venv python3-pyqt6
+```
+
+PyQt6 comes from apt rather than pip because pip builds it very slowly on a Pi.
+
+### 3. Let Other Machines Connect to the Broker
+
+By default, Mosquitto 2.x **only accepts connections from the Pi itself**, so the pit display can't connect until you add this config:
+
+```bash
+sudo tee /etc/mosquitto/conf.d/vms.conf > /dev/null <<'EOF'
+# VMS telemetry: accept MQTT from any machine on the network (pit display)
+listener 1883 0.0.0.0
+allow_anonymous true
+EOF
+sudo systemctl enable --now mosquitto
+sudo systemctl restart mosquitto
+```
+
+Check it: `ss -ltn | grep 1883` should show `0.0.0.0:1883`.
+
+> Anonymous access is fine on the car's private hotspot. Don't do this on a public network.
+
+### 4. Create the Python Environment
+
+`pystart.sh` expects a venv named `venv` inside `Driver_Display/` (git ignores it):
+
+```bash
+cd ~/Desktop/2027-SAE-Electric-VCU/Raspberry_Pi/Driver_Display
+python3 -m venv --system-site-packages venv     # --system-site-packages picks up apt's PyQt6
+venv/bin/pip install "paho-mqtt<2" python-can
+```
+
+> **Keep paho-mqtt below 2.0.** The code uses the 1.x `mqtt.Client(client_id=...)` style, which fails on 2.x.
+
+### 5. Test MQTT
+
+On the Pi, run the test publisher (sends a fake pedal value counting 0–19, four times a second):
+
+```bash
+cd ~/Desktop/2027-SAE-Electric-VCU/Raspberry_Pi
+Driver_Display/venv/bin/python MQTT_Test/mqtt_ota_output.py
+```
+
+In a second SSH session, watch the messages arrive:
+
+```bash
+mosquitto_sub -h localhost -t pedal -v
+# pedal {"timestamp": 1795900444.18, "pedal_position": 1}
+```
+
+### 6. Connect the Pit Display
+
+The pit display (`../Pit_Display/Dashboard-V3.py`) runs on the **pit computer**, not the Pi. On the pit computer (Windows, PowerShell), from the `Pit_Display` folder, first-time setup:
+
+```powershell
+py -3.12 -m venv venv
+venv\Scripts\python -m pip install flask flask-socketio "paho-mqtt<2"
+```
+
+> Use `py -3.12` (a normal Python install), **not** a bare `python` that might be KiCad's bundled Python. Run `where python` to check.
+
+Run it, then open **http://localhost:5000**:
+
+```powershell
+$env:PI_IP = "10.12.194.1"      # optional, see the table below (default is 10.42.0.1)
+venv\Scripts\python Dashboard-V3.py
+```
+
+Set the `PI_IP` environment variable to wherever the Pi is reachable:
+
+| How the pit computer is connected            | `PI_IP`                         |
+| -------------------------------------------- | ------------------------------- |
+| Pi's hotspot (`VCUWIFI`), the race setup     | `10.42.0.1` (default)           |
+| USB-C cable (gadget mode)                    | `10.12.194.1`                   |
+| Same Wi-Fi network as the Pi                 | the Pi's IP (`hostname -I` on the Pi) |
+
+### MQTT Message Format
+
+Topic `pedal`, JSON payload. The keys must match what `Pit_Display/dashboard.js` reads:
+
+```json
+{"timestamp": 1795900444.18, "pedal_position": 37}
+```
+
+---
+
 ## Finding the Pi
 
 If `vmspi` doesn't resolve:

@@ -76,12 +76,14 @@ The VCS is currently built around two **STM32C092** modules and a Raspberry Pi.
 
 ```text
 .
-├── Dashboard/              # Raspberry Pi driver dashboard
-├── Dashboard Webdisplay/   # Remote pit dashboard
+├── Raspberry_Pi/           # Everything that runs on the car's Raspberry Pi (see its README for setup)
+│   ├── Driver_Display/     #   Driver dashboard (CAN → display, publishes MQTT)
+│   ├── CAN_Interface/      #   Vulcan CAN adapter firmware and can0 config
+│   └── MQTT_Test/          #   Test MQTT publisher
+├── Pit_Display/            # Remote pit dashboard (runs on the pit computer)
+│   └── MQTT_Test/          #   Test MQTT receiver
 ├── Developers_Guide/       # Development documentation
 ├── PCB/                  	# PCB and electrical design files
-├── MQTT/                   # MQTT communication
-├── Vulcan/                 # CAN interface and configuration
 ├── Zephyr_apps/            # STM32C092 Zephyr applications
 ├── Zephyr_Scripts/         # Build, flash, and development scripts
 ├── .gitignore

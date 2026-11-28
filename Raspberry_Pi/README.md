@@ -1,0 +1,144 @@
+# Raspberry Pi (VMS Pi)
+
+Everything in this folder runs on the car's Raspberry Pi.
+
+| Folder            | Contents                                                                    |
+| ----------------- | --------------------------------------------------------------------------- |
+| `Driver_Display/` | Driver dashboard (PyQt / pygame). Reads CAN, publishes to MQTT. `pystart.sh` launches it |
+| `CAN_Interface/`  | Vulcan CAN adapter firmware, a sample CAN receiver, and systemd config for `can0` |
+| `MQTT_Test/`      | Test publisher that sends fake pedal data over MQTT                         |
+
+The pit display (runs on the pit computer, **not** the Pi) lives in [`../Pit_Display`](../Pit_Display).
+
+---
+
+## Standard Operating Procedure
+
+Every Pi used on this project is set up with the same settings:
+
+| Setting  | Value   |
+| -------- | ------- |
+| Hostname | `vmspi` |
+| Username | `vms`   |
+| Password | `vms`   |
+
+Connect with:
+
+```
+ssh vms@vmspi
+```
+
+Password: `vms`. If `vmspi` doesn't resolve, try `vmspi.local`, or use the IP address (see [Finding the Pi](#finding-the-pi)).
+
+---
+
+## Setting Up a New SD Card with USB Gadget Mode
+
+In USB gadget mode the Pi shows up as a USB network adapter. **One USB-C cable** between your computer and the Pi powers it and gives you SSH/VNC access. You don't need Wi-Fi, a monitor, or a keyboard.
+
+Official guide (read this first): **[USB gadget mode in Raspberry Pi OS: SSH over USB](https://www.raspberrypi.com/news/usb-gadget-mode-in-raspberry-pi-os-ssh-over-usb/)**
+
+### Requirements
+
+- **Raspberry Pi 4, 5, 500, or Zero 2 W.** On the Pi 4/5, use the **USB-C port on the board**.
+- **Raspberry Pi OS Trixie**, image dated **20 Oct 2025 or newer** (includes the `rpi-usb-gadget` package)
+- **[Raspberry Pi Imager](https://www.raspberrypi.com/software/) 2.0 or newer**
+- **Windows only:** a one-time driver install, `rpi-usb-gadget-driver-setup.exe`, from the [rpi-usb-gadget releases page](https://github.com/raspberrypi/rpi-usb-gadget/releases)
+
+### Writing the SD Card
+
+1. Open Raspberry Pi Imager and choose your Pi model and a **Raspberry Pi OS (Trixie)** image.
+   - If the *Enable USB Gadget Mode* option in step 3 doesn't appear, follow the manifest steps in the official guide linked above.
+2. In **Customisation**, set:
+   - Hostname: `vmspi`
+   - Username: `vms`
+   - Password: `vms`
+   - Enable SSH (password authentication)
+3. In **Interfaces & Features**, turn on **Enable USB Gadget Mode**.
+4. Write the card, put it in the Pi, and connect the Pi's **USB-C port** to your computer.
+5. Wait for first boot. It takes a few minutes and may reboot once. The Pi appears as a new network adapter on your computer, e.g. *"Raspberry Pi USB Remote NDIS Network Device"* on Windows.
+6. Connect: `ssh vms@vmspi`
+
+### Enabling Gadget Mode on an Existing Install
+
+Run these on the Pi (it must be Trixie; check with `cat /etc/os-release`):
+
+```bash
+sudo apt update
+sudo apt install rpi-usb-gadget
+sudo rpi-usb-gadget on
+sudo reboot
+```
+
+### Power Notes
+
+- Some laptop USB ports can't supply enough power for a Pi 4/5, especially with a display or a CAN adapter attached. Random reboots or the connection dropping usually mean a power problem.
+- Plug straight into the computer. Avoid hubs and docks.
+- While gadget mode is on, the USB-C port works only for networking and power, not for USB devices.
+
+---
+
+## Getting the Pi Online
+
+You have two options. Pick whichever fits.
+
+### Option A: Share Your Computer's Internet Over USB-C
+
+The Pi gets internet through your computer, which is useful for `apt` and `git pull`.
+
+**Windows:**
+1. Plug in the Pi and wait for its network adapter to appear.
+2. Press `Win+R` and run `ncpa.cpl`.
+3. Right-click your internet adapter (e.g. **Wi-Fi**), then **Properties → Sharing**.
+4. Check **"Allow other network users to connect through this computer's Internet connection"**, and in the dropdown pick the Pi's adapter.
+5. Give the Pi up to about 60 seconds to get an address.
+
+If it doesn't work, turn sharing off on **all** adapters, plug in the Pi, then turn it back on. Windows can bind sharing to the wrong adapter if the Pi was unplugged when you enabled it.
+
+**macOS:** System Settings → General → Sharing → Internet Sharing. Share from Wi-Fi to the *Raspberry Pi USB Gadget* interface.
+
+### Option B: Use SSH/VNC Over USB to Set Up Wi-Fi on the Pi
+
+Without internet sharing, the Pi uses a fixed address on the USB link: **`10.12.194.1`**. Connect over SSH (or VNC), then join a Wi-Fi network from the Pi:
+
+```bash
+# Interactive menu
+sudo nmtui
+
+# Or one line
+sudo nmcli dev wifi connect "<SSID>" password "<password>"
+
+# List saved connections (the driver display start script brings up "VCUWIFI")
+nmcli con show
+```
+
+---
+
+## VNC (Remote Desktop)
+
+1. On the Pi, enable VNC: `sudo raspi-config` → **Interface Options** → **VNC** → Enable.
+2. On your computer, open a VNC viewer (e.g. RealVNC Viewer or TigerVNC) and connect to `vmspi` (or `vmspi.local` or `10.12.194.1`).
+3. Log in as `vms` / `vms`.
+
+From the desktop you can also set up Wi-Fi with the network icon in the taskbar.
+
+---
+
+## Finding the Pi
+
+If `vmspi` doesn't resolve:
+
+- Try `vmspi.local`. Windows sometimes needs Bonjour/mDNS installed for `.local` names.
+- Over USB without internet sharing, the Pi is always at `10.12.194.1`.
+- On Windows, run `arp -a` and look under the Pi's USB adapter for its IP.
+
+---
+
+## Checking Which Version of the Repo Is on the Pi
+
+```bash
+cd ~/<path-to-repo>
+git log -1 --oneline      # current commit
+git branch -vv            # branch, ahead/behind remote
+git status                # uncommitted changes on the Pi
+```

@@ -6,7 +6,7 @@ import paho.mqtt.client as mqtt
 BROKER = "10.42.0.1"   # e.g. "test.mosquitto.org"
 PORT = 1883
 TOPIC = "pedal"
-CLIENT_ID = "publisher_001"
+CLIENT_ID = "test_publisher"
 
 # Callback when connected
 def on_connect(client, userdata, flags, rc):
@@ -45,7 +45,7 @@ try:
 
         payload = {
             "timestamp": time.time(),
-            "accelerator": pedal_num
+            "pedal_position": pedal_num
         }
 
         result = client.publish(TOPIC, json.dumps(payload), qos=1)

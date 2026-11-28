@@ -101,9 +101,10 @@ def can_listener():
                 if msg.arbitration_id == ACCELERATOR_MSG_ID:
                     accel_pos = msg.data[1]
                     print("accel in rec thread", accel_pos)
-                    # MQTT Sending
+                    # MQTT Sending — JSON keys must match what Pit_Display/dashboard.js reads
                     if previous_pos != accel_pos:
-                        client.publish(TOPIC, f"{accel_pos}", qos=0)
+                        payload = {"timestamp": time.time(), "pedal_position": accel_pos}
+                        client.publish(TOPIC, json.dumps(payload), qos=0)
                         previous_pos = accel_pos
                 elif msg.arbitration_id == BRAKE_MSG_ID:
                     brake_pos = msg.data[1]

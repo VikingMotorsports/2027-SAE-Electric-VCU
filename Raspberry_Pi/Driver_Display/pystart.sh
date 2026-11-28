@@ -5,4 +5,4 @@ nmcli con up VCUWIFI
 sleep 3
 source venv/bin/activate
 
-python3  driver_dash_pyqt_no_pit_display.py
+python3  driver_display.py

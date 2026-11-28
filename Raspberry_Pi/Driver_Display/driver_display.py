@@ -16,6 +16,7 @@ import can
 import threading
 import queue
 import json
+import os
 import paho.mqtt.client as mqtt
 
 try:
@@ -37,7 +38,7 @@ except ImportError:
 # ─────────────────────────────────────────────────────────────────────────────
 
 # Configuration
-BROKER = "10.42.0.1"
+BROKER = "localhost"   # the mosquitto broker runs on this Pi; the pit display connects to the Pi
 PORT = 1883
 TOPIC = "pedal"
 CLIENT_ID = "publisher_001"
@@ -79,7 +80,8 @@ ACCELERATOR_MSG_ID = 0x080
 can_buffer = queue.Queue(maxsize=1000)
 
 # Initialize CAN bus (Linux SocketCAN example, adjust for your platform and CAN interface)
-bus = can.interface.Bus(bustype='socketcan', channel='can0', bitrate=500000)
+# CAN_CHANNEL env var picks the interface: can0 (real Vulcan adapter, default) or vcan0 (virtual, for testing)
+bus = can.interface.Bus(interface='socketcan', channel=os.environ.get('CAN_CHANNEL', 'can0'), bitrate=500000)
 # Below is for testing
 #bus = can.interface.Bus(interface='virtual', channel='test', bitrate=500000)
 

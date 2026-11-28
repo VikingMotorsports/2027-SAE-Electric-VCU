@@ -8236,7 +8236,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "07c1879c-060d-4fc7-8aaa-6f2736b14967")
-		(property "Reference" "C6"
+		(property "Reference" "C4"
 			(at 176.784 175.768 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8388,7 +8388,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "C6")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -8405,7 +8405,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "199a5b47-1db3-4b81-902e-36522c4dd1be")
-		(property "Reference" "R6"
+		(property "Reference" "R5"
 			(at 150.876 234.442 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8555,7 +8555,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "R6")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -8573,7 +8573,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1c34a67b-3b90-45dc-942c-bdaf2d046627")
-		(property "Reference" "J1"
+		(property "Reference" "J2"
 			(at 46.99 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8850,7 +8850,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "J1")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -8944,10 +8944,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "1dba1601-120b-4696-9727-0dac5d096621")
 		(property "Reference" "J15"
-			(at 40.64 246.3799 0)
+			(at 39.624 244.856 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8957,8 +8956,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3V3"
-			(at 40.64 248.9199 0)
+		(property "Value" "310-87-104-41-001101"
+			(at 26.924 254.508 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8990,7 +8989,7 @@
 				)
 			)
 		)
-		(property "Description" "4 Position Header Connector 0.100\" (2.54mm) Through Hole Gold"
+		(property "Description" "4 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 38.1 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -9012,7 +9011,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7037-ND"
+		(property "DPN" "1212-1092-ND"
 			(at 38.1 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -9023,7 +9022,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 38.1 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -9034,7 +9033,7 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC041LFBN-RC"
+		(property "MPN" "310-87-104-41-001101"
 			(at 38.1 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -9121,8 +9120,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1fe2bde6-9ecc-4f25-a7bd-215bd0e9c9ab")
-		(property "Reference" "J17"
-			(at 355.346 211.582 0)
+		(property "Reference" "J11"
+			(at 374.904 212.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9132,8 +9131,8 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "MCU4"
-			(at 359.41 214.376 0)
+		(property "Value" "801-87-010-10-012101"
+			(at 378.968 214.884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9154,7 +9153,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/937/Female_Headers.100_DS.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7135/PdfFile_247581.pdf"
 			(at 350.52 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -9165,7 +9164,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "10 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 350.52 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -9187,7 +9186,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7043-ND"
+		(property "DPN" "1212-1197-ND"
 			(at 350.52 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -9198,7 +9197,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 350.52 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -9209,7 +9208,7 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC101LFBN-RC"
+		(property "MPN" "801-87-010-10-012101"
 			(at 350.52 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -9220,7 +9219,7 @@
 				)
 			)
 		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC101LFBN-RC/810182"
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/preci-dip/801-87-010-10-012101/3757447"
 			(at 350.52 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -9297,7 +9296,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "J17")
+					(reference "J11")
 					(unit 1)
 				)
 			)
@@ -9315,7 +9314,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "22162f5a-52a5-4119-a2c8-0119ff28e8a3")
-		(property "Reference" "C5"
+		(property "Reference" "C1"
 			(at 135.89 168.402 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9467,7 +9466,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "C5")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -9485,7 +9484,7 @@
 		(dnp no)
 		(uuid "243467ea-91e2-403b-b043-704880ae901b")
 		(property "Reference" "J3"
-			(at 67.818 41.656 0)
+			(at 70.104 47.498 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9495,8 +9494,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CN2"
-			(at 67.818 44.196 0)
+		(property "Value" "801-87-010-10-012101"
+			(at 70.104 50.038 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9517,7 +9516,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/937/Female_Headers.100_DS.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7135/PdfFile_247581.pdf"
 			(at 67.31 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9528,7 +9527,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "10 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 67.31 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9550,7 +9549,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7043-ND"
+		(property "DPN" "1212-1197-ND"
 			(at 67.31 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9561,7 +9560,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 67.31 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9572,7 +9571,7 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC101LFBN-RC"
+		(property "MPN" "801-87-010-10-012101"
 			(at 67.31 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9583,7 +9582,7 @@
 				)
 			)
 		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC101LFBN-RC/810182"
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/preci-dip/801-87-010-10-012101/3757447"
 			(at 67.31 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9678,7 +9677,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2a8b67fc-cfd4-4bf4-be7b-e9047c3c6e37")
-		(property "Reference" "R1"
+		(property "Reference" "R4"
 			(at 58.42 190.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9830,7 +9829,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "R1")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -9848,7 +9847,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2be0a775-f2bf-4b8d-ad48-ca7f40c1aeb9")
-		(property "Reference" "C12"
+		(property "Reference" "C14"
 			(at 104.394 243.078 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10000,7 +9999,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "C12")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -10018,8 +10017,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3271a21f-4b90-4086-bb9d-56249dba83c4")
-		(property "Reference" "J9"
-			(at 50.546 240.284 0)
+		(property "Reference" "J14"
+			(at 50.8 239.268 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10028,8 +10027,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 50.546 242.824 0)
+		(property "Value" "310-87-104-41-001101"
+			(at 54.102 248.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10060,7 +10059,7 @@
 				)
 			)
 		)
-		(property "Description" "4 Position Header Connector 0.100\" (2.54mm) Through Hole Gold"
+		(property "Description" "4 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 53.34 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -10082,7 +10081,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7037-ND"
+		(property "DPN" "1212-1092-ND"
 			(at 53.34 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -10093,7 +10092,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 53.34 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -10104,7 +10103,7 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC041LFBN-RC"
+		(property "MPN" "310-87-104-41-001101"
 			(at 53.34 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -10174,7 +10173,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "J9")
+					(reference "J14")
 					(unit 1)
 				)
 			)
@@ -10436,7 +10435,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "36b52dfd-de78-48bb-8f9a-f3ee7653d1b9")
-		(property "Reference" "U4"
+		(property "Reference" "U2"
 			(at 118.11 222.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10607,7 +10606,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "U4")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -10625,7 +10624,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3b3b0099-9cec-4ddb-ad89-c147927923c1")
-		(property "Reference" "U3"
+		(property "Reference" "U1"
 			(at 118.11 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10796,7 +10795,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "U3")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -10986,7 +10985,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4181d871-9042-4be5-bc38-6661baa49291")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR011"
 			(at 27.94 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -11047,7 +11046,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "#PWR06")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -11065,7 +11064,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4577505d-5481-4250-b2f3-252d77366490")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR05"
 			(at 184.15 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -11125,7 +11124,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "#PWR022")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -11143,7 +11142,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4593de40-6a00-4d31-aa10-ed6c454863a0")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR016"
 			(at 62.23 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -11203,7 +11202,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "#PWR08")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -11221,7 +11220,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4aef6735-c50a-4669-9ee2-8c7f82f839e1")
-		(property "Reference" "C7"
+		(property "Reference" "C5"
 			(at 183.134 175.768 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11373,7 +11372,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "C7")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -11391,7 +11390,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4b55d790-e240-46ee-8032-cdeec58768a5")
-		(property "Reference" "J5"
+		(property "Reference" "J7"
 			(at 351.79 171.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11402,7 +11401,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MCU6"
+		(property "Value" "310-87-104-41-001101"
 			(at 351.79 173.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11435,7 +11434,7 @@
 				)
 			)
 		)
-		(property "Description" "4 Position Header Connector 0.100\" (2.54mm) Through Hole Gold"
+		(property "Description" "4 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 349.25 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -11457,7 +11456,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7037-ND"
+		(property "DPN" "1212-1092-ND"
 			(at 349.25 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -11468,7 +11467,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 349.25 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -11479,7 +11478,7 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC041LFBN-RC"
+		(property "MPN" "310-87-104-41-001101"
 			(at 349.25 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -11549,7 +11548,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "J5")
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -11565,10 +11564,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4ed5cc49-754c-4036-88e2-8aaa3bc0d1c3")
-		(property "Reference" "J14"
-			(at 40.64 233.6799 0)
+		(property "Reference" "J12"
+			(at 36.068 228.346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11578,8 +11576,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5V"
-			(at 40.64 236.2199 0)
+		(property "Value" "310-87-104-41-001101"
+			(at 22.86 241.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11611,7 +11609,7 @@
 				)
 			)
 		)
-		(property "Description" "4 Position Header Connector 0.100\" (2.54mm) Through Hole Gold"
+		(property "Description" "4 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 38.1 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -11633,7 +11631,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7037-ND"
+		(property "DPN" "1212-1092-ND"
 			(at 38.1 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -11644,7 +11642,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 38.1 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -11655,7 +11653,7 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC041LFBN-RC"
+		(property "MPN" "310-87-104-41-001101"
 			(at 38.1 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -11725,7 +11723,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "J14")
+					(reference "J12")
 					(unit 1)
 				)
 			)
@@ -11743,8 +11741,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4fdbef09-2ce0-49d6-a1ec-c7e45a5ce3eb")
-		(property "Reference" "J13"
-			(at 287.02 172.974 0)
+		(property "Reference" "J8"
+			(at 265.176 171.196 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11754,8 +11752,8 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "MCU2"
-			(at 282.956 175.768 0)
+		(property "Value" "801-87-010-10-012101"
+			(at 261.112 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11776,7 +11774,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/937/Female_Headers.100_DS.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7135/PdfFile_247581.pdf"
 			(at 290.83 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -11787,7 +11785,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "10 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 290.83 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -11809,7 +11807,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7043-ND"
+		(property "DPN" "1212-1197-ND"
 			(at 290.83 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -11820,7 +11818,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 290.83 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -11831,7 +11829,7 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC101LFBN-RC"
+		(property "MPN" "801-87-010-10-012101"
 			(at 290.83 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -11842,7 +11840,7 @@
 				)
 			)
 		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC101LFBN-RC/810182"
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/preci-dip/801-87-010-10-012101/3757447"
 			(at 290.83 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -11919,7 +11917,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "J13")
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -11937,7 +11935,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5419ad75-f77c-4d0d-9404-a3c13c6385e0")
-		(property "Reference" "C21"
+		(property "Reference" "C13"
 			(at 189.484 235.458 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12089,7 +12087,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "C21")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -12107,7 +12105,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "55839632-bda1-4071-b8c5-ef2fe31bef93")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR07"
 			(at 199.39 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -12167,7 +12165,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "#PWR015")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -12184,7 +12182,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5b68c9f6-5dbc-4a58-b2db-5333b05a0888")
-		(property "Reference" "D4"
+		(property "Reference" "D2"
 			(at 197.612 250.444 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12345,7 +12343,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "D4")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -12363,7 +12361,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "63014aa0-2086-4c25-8d59-449df5e202bd")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR08"
 			(at 55.88 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -12424,7 +12422,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "#PWR012")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -12442,7 +12440,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "671a4349-724f-4fed-a706-e26566185646")
-		(property "Reference" "C10"
+		(property "Reference" "C9"
 			(at 91.694 232.918 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12594,7 +12592,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "C10")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -12612,7 +12610,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "68429c90-0a6f-462b-b055-5b4c82fc0ecf")
-		(property "Reference" "C19"
+		(property "Reference" "C11"
 			(at 176.784 235.458 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12764,7 +12762,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "C19")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -12781,7 +12779,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "686ecc9a-cb60-40e2-b6c2-e929e61f7dfc")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR010"
 			(at 22.86 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -12842,7 +12840,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "#PWR04")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -12859,7 +12857,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "69174477-052f-47a4-9b8b-4107a5fc34d1")
-		(property "Reference" "J7"
+		(property "Reference" "J9"
 			(at 352.552 185.928 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12870,7 +12868,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MCU5"
+		(property "Value" "801-87-006-10-012101"
 			(at 352.552 188.468 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12892,7 +12890,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/937/Female_Headers.100_DS.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7135/PdfFile_247581.pdf"
 			(at 349.25 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -12903,7 +12901,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "6 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 349.25 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -12925,7 +12923,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7039-ND"
+		(property "DPN" "801-87-006-10-012101-ND"
 			(at 349.25 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -12936,7 +12934,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 349.25 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -12947,7 +12945,7 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC061LFBN-RC"
+		(property "MPN" "801-87-006-10-012101"
 			(at 349.25 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -12958,7 +12956,7 @@
 				)
 			)
 		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC061LFBN-RC/810178"
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/preci-dip/801-87-006-10-012101/4125888"
 			(at 349.25 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -13023,7 +13021,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "J7")
+					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -13041,7 +13039,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6b3ba036-f4a7-4704-9977-118d30babd60")
-		(property "Reference" "C11"
+		(property "Reference" "C10"
 			(at 100.584 232.918 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13193,7 +13191,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "C11")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -13211,7 +13209,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6cac9529-3adb-4b27-8e46-4417ca4ce243")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR04"
 			(at 92.71 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -13271,7 +13269,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "#PWR021")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -13288,7 +13286,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "72b84f67-6d45-48d0-92cc-944e748e536e")
-		(property "Reference" "#FLG05"
+		(property "Reference" "#FLG02"
 			(at 87.63 168.275 0)
 			(hide yes)
 			(show_name no)
@@ -13349,7 +13347,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "#FLG05")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -13682,7 +13680,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7c3b9ce1-9da0-4bc2-9b5b-afc971ee3cb4")
-		(property "Reference" "R4"
+		(property "Reference" "R1"
 			(at 150.876 174.752 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13832,7 +13830,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "R4")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -14018,7 +14016,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7fb21fd4-f925-4bbe-a543-e57ff9141a2d")
-		(property "Reference" "C20"
+		(property "Reference" "C12"
 			(at 183.134 235.458 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14170,7 +14168,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "C20")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -14187,8 +14185,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7fb240bc-88d2-4f06-bc64-ac77d652cc16")
-		(property "Reference" "J10"
-			(at 51.308 230.632 0)
+		(property "Reference" "J13"
+			(at 54.356 228.346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14198,8 +14196,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12V"
-			(at 50.8 233.172 0)
+		(property "Value" "310-83-102-41-001101-ND"
+			(at 76.2 235.966 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14220,7 +14218,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/937/Female_Headers.100_DS.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8890/PdfFile_256753.pdf"
 			(at 53.34 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -14231,7 +14229,7 @@
 				)
 			)
 		)
-		(property "Description" "2 Position Header Connector 0.100\" (2.54mm) Through Hole Gold"
+		(property "Description" "2 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 53.34 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -14253,7 +14251,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7035-ND"
+		(property "DPN" "310-83-102-41-001101-ND"
 			(at 53.34 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -14264,7 +14262,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 53.34 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -14275,7 +14273,7 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC021LFBN-RC"
+		(property "MPN" "310-83-102-41-001101"
 			(at 53.34 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -14286,7 +14284,7 @@
 				)
 			)
 		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC021LFBN-RC/810174"
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/preci-dip/310-83-102-41-001101/4095638"
 			(at 53.34 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -14339,7 +14337,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "J10")
+					(reference "J13")
 					(unit 1)
 				)
 			)
@@ -14357,7 +14355,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8c3b96e9-6710-4ecb-8236-d50bc71a7e47")
-		(property "Reference" "C3"
+		(property "Reference" "C2"
 			(at 91.694 173.228 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14509,7 +14507,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "C3")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -14527,7 +14525,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9112f25d-1942-4c37-8649-eafeb36b8c12")
-		(property "Reference" "C8"
+		(property "Reference" "C6"
 			(at 189.484 175.768 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14679,7 +14677,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "C8")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -14697,7 +14695,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "95695343-82a2-4d33-9129-35537599d0df")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR02"
 			(at 199.39 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -14758,7 +14756,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "#PWR07")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -14776,8 +14774,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b981b75-f7df-4756-b28e-28e755ccfebb")
-		(property "Reference" "J16"
-			(at 287.274 211.328 0)
+		(property "Reference" "J10"
+			(at 264.668 211.582 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14787,8 +14785,8 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "MCU3"
-			(at 283.21 214.122 0)
+		(property "Value" "801-87-010-10-012101"
+			(at 260.604 214.376 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14809,7 +14807,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/937/Female_Headers.100_DS.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7135/PdfFile_247581.pdf"
 			(at 290.83 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -14820,7 +14818,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "10 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 290.83 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -14842,7 +14840,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7043-ND"
+		(property "DPN" "1212-1197-ND"
 			(at 290.83 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -14853,7 +14851,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 290.83 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -14864,7 +14862,7 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC101LFBN-RC"
+		(property "MPN" "801-87-010-10-012101"
 			(at 290.83 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -14875,7 +14873,7 @@
 				)
 			)
 		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC101LFBN-RC/810182"
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/preci-dip/801-87-010-10-012101/3757447"
 			(at 290.83 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -14952,7 +14950,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "J16")
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -14970,7 +14968,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b9b16b1-7bf0-4b6f-b447-8c2584737ed2")
-		(property "Reference" "C4"
+		(property "Reference" "C3"
 			(at 100.584 173.228 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15122,7 +15120,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "C4")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -15140,7 +15138,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9be1f095-7677-4ccc-8475-ac82dba7af73")
-		(property "Reference" "C9"
+		(property "Reference" "C7"
 			(at 104.394 183.388 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15292,7 +15290,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "C9")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -15310,7 +15308,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9ee2c3ce-0b48-445a-87a2-99867fb6c050")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR013"
 			(at 92.71 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -15370,7 +15368,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "#PWR024")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -15388,7 +15386,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a02306bb-d1c0-4cd6-94ca-e0470b5a11b9")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR018"
 			(at 118.11 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -15448,7 +15446,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "#PWR025")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -15466,7 +15464,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a2933f16-5979-4d97-9401-a439a477b55d")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR03"
 			(at 210.82 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -15527,7 +15525,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "#PWR09")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -15545,7 +15543,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a3481084-1924-41e5-b0cd-a4c6807b84ac")
-		(property "Reference" "J1"
+		(property "Reference" "J2"
 			(at 46.99 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15822,7 +15820,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "J1")
+					(reference "J2")
 					(unit 2)
 				)
 			)
@@ -15839,7 +15837,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa57f574-2a4a-4b6a-b2be-6c41d5fe191f")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR012"
 			(at 63.5 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -15899,7 +15897,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "#PWR02")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -15917,7 +15915,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "af10a7df-10a3-4c77-97ef-004cce84863a")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR014"
 			(at 184.15 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -15977,7 +15975,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "#PWR027")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -16109,7 +16107,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b498e893-996d-4f19-b59a-319ba315c2f6")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR015"
 			(at 153.67 254 0)
 			(hide yes)
 			(show_name no)
@@ -16169,7 +16167,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "#PWR026")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -16350,7 +16348,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bb61faed-1bd3-4e57-8bd9-dce60a625209")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR06"
 			(at 153.67 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -16410,7 +16408,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "#PWR023")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -16778,7 +16776,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c3f71688-1d77-4602-993f-e8a9d01c4f21")
-		(property "Reference" "C18"
+		(property "Reference" "C8"
 			(at 135.89 228.092 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16930,7 +16928,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "C18")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -16947,8 +16945,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c680f550-bfe5-42f9-8c90-97d5c6015124")
-		(property "Reference" "J6"
-			(at 65.786 75.946 0)
+		(property "Reference" "J5"
+			(at 69.596 96.266 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16958,8 +16956,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CN4"
-			(at 65.786 78.486 0)
+		(property "Value" "801-87-006-10-012101"
+			(at 69.596 98.806 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16980,7 +16978,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/937/Female_Headers.100_DS.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7135/PdfFile_247581.pdf"
 			(at 67.31 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -16991,7 +16989,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "6 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 67.31 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -17013,7 +17011,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7039-ND"
+		(property "DPN" "801-87-006-10-012101-ND"
 			(at 67.31 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -17024,7 +17022,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 67.31 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -17035,7 +17033,7 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC061LFBN-RC"
+		(property "MPN" "801-87-006-10-012101"
 			(at 67.31 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -17046,7 +17044,7 @@
 				)
 			)
 		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC061LFBN-RC/810178"
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/preci-dip/801-87-006-10-012101/4125888"
 			(at 67.31 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -17111,7 +17109,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "J6")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -17128,7 +17126,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c96e8701-333b-4220-942c-ff74abd91a0b")
-		(property "Reference" "R8"
+		(property "Reference" "R6"
 			(at 197.104 237.998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17278,7 +17276,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "R8")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -17297,7 +17295,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dd8342fc-3fbf-4533-9af3-3ce20a5fb59c")
-		(property "Reference" "J2"
+		(property "Reference" "J1"
 			(at 26.67 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17307,7 +17305,7 @@
 				)
 			)
 		)
-		(property "Value" "CN1"
+		(property "Value" "801-87-010-10-012101"
 			(at 26.67 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17328,7 +17326,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/937/Female_Headers.100_DS.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7135/PdfFile_247581.pdf"
 			(at 26.67 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -17339,7 +17337,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "10 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 26.67 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -17361,7 +17359,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7043-ND"
+		(property "DPN" "1212-1197-ND"
 			(at 26.67 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -17372,7 +17370,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 26.67 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -17383,7 +17381,7 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC101LFBN-RC"
+		(property "MPN" "801-87-010-10-012101"
 			(at 26.67 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -17394,7 +17392,7 @@
 				)
 			)
 		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC101LFBN-RC/810182"
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/preci-dip/801-87-010-10-012101/3757447"
 			(at 26.67 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -17471,7 +17469,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "J2")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -17489,7 +17487,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e6b9be46-3fda-4c57-a95b-f2d986ee6c48")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR09"
 			(at 118.11 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -17549,7 +17547,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "#PWR020")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -17734,8 +17732,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f03aaf2e-ff8f-469a-b54c-6ef3c4f749f9")
-		(property "Reference" "J12"
-			(at 286.766 146.05 0)
+		(property "Reference" "J6"
+			(at 267.462 142.748 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17745,8 +17743,8 @@
 				(justify left top)
 			)
 		)
-		(property "Value" "MCU1"
-			(at 282.702 148.844 0)
+		(property "Value" "801-87-010-10-012101"
+			(at 263.398 145.542 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17767,7 +17765,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/937/Female_Headers.100_DS.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7135/PdfFile_247581.pdf"
 			(at 290.83 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -17778,7 +17776,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "10 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 290.83 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -17800,7 +17798,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7043-ND"
+		(property "DPN" "1212-1197-ND"
 			(at 290.83 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -17811,7 +17809,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 290.83 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -17822,7 +17820,7 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC101LFBN-RC"
+		(property "MPN" "801-87-010-10-012101"
 			(at 290.83 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -17833,7 +17831,7 @@
 				)
 			)
 		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC101LFBN-RC/810182"
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/preci-dip/801-87-010-10-012101/3757447"
 			(at 290.83 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -17910,7 +17908,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "J12")
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -17927,7 +17925,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f38f3f1f-6c55-4c9c-9942-866bc1d4c87b")
-		(property "Reference" "R5"
+		(property "Reference" "R3"
 			(at 151.384 180.848 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18077,7 +18075,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "R5")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -18095,7 +18093,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f5b365d7-487c-4f74-b59b-ad0e954c60da")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR017"
 			(at 199.39 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -18155,7 +18153,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "#PWR028")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -18172,7 +18170,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f800f5e5-27ce-4daf-affd-33cdc0cb3611")
-		(property "Reference" "#FLG04"
+		(property "Reference" "#FLG05"
 			(at 64.135 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -18233,7 +18231,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "#FLG04")
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
@@ -18252,7 +18250,7 @@
 		(dnp no)
 		(uuid "fb230cd1-a659-43e3-bc27-2acc7f872417")
 		(property "Reference" "J4"
-			(at 26.67 76.2 0)
+			(at 19.558 76.708 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18261,8 +18259,8 @@
 				)
 			)
 		)
-		(property "Value" "CN3"
-			(at 26.67 78.74 0)
+		(property "Value" "801-87-006-10-012101"
+			(at 19.558 79.248 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18282,7 +18280,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/937/Female_Headers.100_DS.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7135/PdfFile_247581.pdf"
 			(at 26.67 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -18293,7 +18291,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "6 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 26.67 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -18315,7 +18313,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7039-ND"
+		(property "DPN" "801-87-006-10-012101-ND"
 			(at 26.67 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -18326,7 +18324,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 26.67 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -18337,7 +18335,7 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC061LFBN-RC"
+		(property "MPN" "801-87-006-10-012101"
 			(at 26.67 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -18348,7 +18346,7 @@
 				)
 			)
 		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC061LFBN-RC/810178"
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/preci-dip/801-87-006-10-012101/4125888"
 			(at 26.67 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -18430,7 +18428,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fb5bf155-ba9e-4693-9b9c-4493c4f51fad")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG04"
 			(at 20.955 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -18491,7 +18489,7 @@
 		(instances
 			(project "VCU_Module"
 				(path "/efb70416-ce55-4766-98ba-c3d23efcccb1"
-					(reference "#FLG02")
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)

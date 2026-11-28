@@ -143,7 +143,7 @@
 		(at 127.6 110.815)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R5"
+		(property "Reference" "R3"
 			(at -0.1 1.685 0)
 			(layer "F.SilkS")
 			(uuid "ee47c867-f5f3-4bb0-a52e-c1099ae20431")
@@ -370,7 +370,7 @@
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
-			(net "Net-(U3-FB)")
+			(net "Net-(U1-FB)")
 			(pintype "passive")
 			(uuid "13accff7-0c9b-47df-a97f-c36b48e737c3")
 		)
@@ -393,7 +393,7 @@
 		(at 165 107.7 90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
-		(property "Reference" "C13"
+		(property "Reference" "C17"
 			(at -2.4 -0.1 180)
 			(layer "F.SilkS")
 			(uuid "a7f088f4-3586-4968-a27a-e77f46c8c735")
@@ -643,7 +643,7 @@
 		(at 131.2 97.8)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R6"
+		(property "Reference" "R5"
 			(at -0.4 1.65 0)
 			(layer "F.SilkS")
 			(uuid "f8010457-ae6d-4639-9ba8-e92f7ecc59ac")
@@ -861,7 +861,7 @@
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
-			(net "Net-(U4-FB)")
+			(net "Net-(U2-FB)")
 			(pintype "passive")
 			(uuid "7e670223-a660-407a-850c-f65a47d6d581")
 		)
@@ -893,7 +893,7 @@
 		(at 138.49 121.035 180)
 		(descr "Through hole straight pin header, 1x02, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x02 2.54mm single row")
-		(property "Reference" "J8"
+		(property "Reference" "J17"
 			(at 0 -2.38 0)
 			(layer "F.SilkS")
 			(uuid "aef131d1-c46f-4844-b03a-64cd42bb4f9b")
@@ -915,7 +915,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://suddendocs.samtec.com/catalog_english/td.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8890/PdfFile_256753.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -989,7 +989,7 @@
 				)
 			)
 		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/samtec-inc/TS-102-T-A/1105492"
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/preci-dip/310-87-104-41-001101/3757342"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1202,13 +1202,13 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J8-Pin_2)")
+			(net "Net-(J17-Pin_2)")
 			(pinfunction "Pin_2_2")
 			(pintype "passive")
 			(uuid "cf28aadd-3e3e-4c8c-aa41-8f7a93fdb28c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x02_P2.54mm_Vertical.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1226,7 +1226,7 @@
 		(at 130.5 105.815 -90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
-		(property "Reference" "C5"
+		(property "Reference" "C1"
 			(at -2.265 0.05 180)
 			(layer "F.SilkS")
 			(uuid "9749ab16-df2c-443d-80f7-0e22403262e9")
@@ -1444,7 +1444,7 @@
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U3-SW)")
+			(net "Net-(U1-SW)")
 			(pintype "passive")
 			(uuid "9eb5e80c-374e-466c-9fae-5d6b21a91bab")
 		)
@@ -1453,7 +1453,7 @@
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U3-BOOT)")
+			(net "Net-(U1-BOOT)")
 			(pintype "passive")
 			(uuid "2e011120-cf7c-41a2-a357-1f1a09050c25")
 		)
@@ -1476,7 +1476,7 @@
 		(at 136.7 94.55 -90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
-		(property "Reference" "C21"
+		(property "Reference" "C13"
 			(at -2.3 0.05 180)
 			(layer "F.SilkS")
 			(uuid "4d96ba40-bed5-40ac-b81e-0b235df0959c")
@@ -1944,7 +1944,7 @@
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
-			(net "Net-(D2-A)")
+			(net "Net-(D4-A)")
 			(pintype "passive")
 			(uuid "ca58b539-2ffb-4bca-b106-cf700a6a81e2")
 		)
@@ -1974,7 +1974,7 @@
 		(layer "F.Cu")
 		(uuid "1dd68810-1d68-4120-9763-fac883a0c124")
 		(at 128.5 120)
-		(property "Reference" "U6"
+		(property "Reference" "U3"
 			(at -0.05 3.45 0)
 			(layer "F.SilkS")
 			(uuid "ce04d358-4dcf-4bdd-9586-8de1b073fb99")
@@ -2427,7 +2427,7 @@
 		(at 125.6 95.6)
 		(descr "Texas Instruments HSOP 9, 1.27mm pitch, 3.9x4.9mm body, exposed pad, thermal vias, DDA0008J (http://www.ti.com/lit/ds/symlink/tps5430.pdf)")
 		(tags "HSOP 1.27")
-		(property "Reference" "U4"
+		(property "Reference" "U2"
 			(at 0 -3.5 0)
 			(layer "F.SilkS")
 			(uuid "6332e8d1-c22c-4018-bda7-389f8380c884")
@@ -2767,7 +2767,7 @@
 			(at -2.7 1.905)
 			(size 1.55 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U4-PG-Pad4)")
+			(net "unconnected-(U2-PG-Pad4)")
 			(pinfunction "PG_4")
 			(pintype "open_collector+no_connect")
 			(uuid "9717ecc5-5061-4f4e-aef7-e3cf885d9d21")
@@ -2776,7 +2776,7 @@
 			(at 2.7 1.905)
 			(size 1.55 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U4-FB)")
+			(net "Net-(U2-FB)")
 			(pinfunction "FB_5")
 			(pintype "input")
 			(uuid "51c21002-b01f-4ed3-9716-3a4a05cc2aad")
@@ -2785,7 +2785,7 @@
 			(at 2.7 0.635)
 			(size 1.55 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U4-VCC)")
+			(net "Net-(U2-VCC)")
 			(pinfunction "VCC_6")
 			(pintype "power_out")
 			(uuid "bce61b12-5ac6-4500-9194-3ef0fe5d119c")
@@ -2794,7 +2794,7 @@
 			(at 2.7 -0.635)
 			(size 1.55 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U4-BOOT)")
+			(net "Net-(U2-BOOT)")
 			(pinfunction "BOOT_7")
 			(pintype "input")
 			(uuid "0033973f-844e-470d-a6cf-1a45670e5dca")
@@ -2803,7 +2803,7 @@
 			(at 2.7 -1.905)
 			(size 1.55 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U4-SW)")
+			(net "Net-(U2-SW)")
 			(pinfunction "SW_8")
 			(pintype "output")
 			(uuid "21248efb-6bde-4c31-a42e-6dd69c4a03a3")
@@ -2952,9 +2952,9 @@
 				)
 			)
 		)
-		(property "Value" "3V3"
+		(property "Value" "310-87-104-41-001101"
 			(at 3.1 4.31 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "b72da260-882f-4ebb-ad93-540e0e4b6f35")
 			(effects
 				(font
@@ -2974,7 +2974,7 @@
 				)
 			)
 		)
-		(property "Description" "4 Position Header Connector 0.100\" (2.54mm) Through Hole Gold"
+		(property "Description" "4 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2982,6 +2982,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC041LFBN-RC/810176"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd0c60f0-fd8d-4c2a-9330-08b8c7b7bfd7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2998,7 +3011,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7037-ND"
+		(property "DPN" "1212-1092-ND"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3011,7 +3024,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3024,25 +3037,12 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC041LFBN-RC"
+		(property "MPN" "310-87-104-41-001101"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "606467d5-7b03-4990-8df6-1407e1f23b25")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC041LFBN-RC/810176"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "dd0c60f0-fd8d-4c2a-9330-08b8c7b7bfd7")
 			(effects
 				(font
 					(size 1 1)
@@ -3082,6 +3082,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "01ad9326-68e0-4e27-b6cf-e7db21eb1278")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC041LFBN-RC/810176"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d05e036-0cd4-4c3b-b934-ae7ffa3c62b8")
 			(effects
 				(font
 					(size 1 1)
@@ -3278,15 +3291,15 @@
 			(uuid "f5c12a1f-e6f0-40f6-b654-b8d33809bafe")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x04_P2.54mm_Vertical.step"
+		(model "${VMS_LIBRARIES}/VMS_3DModels/pcb_connector_310-87-104-41-001101.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 -3.75 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -90)
 			)
 		)
 	)
@@ -3296,7 +3309,7 @@
 		(at 142 58 180)
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "LED handsolder")
-		(property "Reference" "D5"
+		(property "Reference" "D3"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
 			(uuid "1fce2b2c-ba02-4088-b016-8d4c26f077b1")
@@ -3586,7 +3599,7 @@
 			(size 1.15 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "Net-(D5-A)")
+			(net "Net-(D3-A)")
 			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "5e89e092-7e9d-40dc-b906-fac2951b7887")
@@ -3610,7 +3623,7 @@
 		(at 133.4 107.015)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
-		(property "Reference" "C9"
+		(property "Reference" "C7"
 			(at 0 0.035 90)
 			(layer "F.SilkS")
 			(uuid "b989d464-4af5-4794-a78e-f7120554f855")
@@ -3828,7 +3841,7 @@
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U3-VCC)")
+			(net "Net-(U1-VCC)")
 			(pintype "passive")
 			(uuid "4d09e040-06b7-41e4-8399-3c2c1b1aa805")
 		)
@@ -3860,7 +3873,7 @@
 		(at 120.65 97.6 -90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
-		(property "Reference" "C11"
+		(property "Reference" "C10"
 			(at 2.45 -0.3 180)
 			(layer "F.SilkS")
 			(uuid "79041040-746d-4a0c-b83f-b947f21b6252")
@@ -4110,7 +4123,7 @@
 		(at 162.5 107.7 -90)
 		(descr "SOD-323")
 		(tags "SOD-323")
-		(property "Reference" "CR3"
+		(property "Reference" "CR2"
 			(at 2.2 1.15 0)
 			(layer "F.SilkS")
 			(uuid "da7ba65c-920a-4d5a-8e28-a8d33a141850")
@@ -4503,7 +4516,7 @@
 				)
 			)
 		)
-		(property "Value" "CN3"
+		(property "Value" "801-87-006-10-012101"
 			(at 0 15.08 90)
 			(layer "F.Fab")
 			(uuid "b179b188-d0e7-4575-86af-10c65ef2809a")
@@ -4514,7 +4527,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/937/Female_Headers.100_DS.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7135/PdfFile_247581.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4525,7 +4538,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "6 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4533,6 +4546,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "Preci-Dip"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "84531c00-a38b-468b-b68b-6b4a8803b71c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4549,7 +4575,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7039-ND"
+		(property "DPN" "801-87-006-10-012101-ND"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4562,20 +4588,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "84531c00-a38b-468b-b68b-6b4a8803b71c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "PPPC061LFBN-RC"
+		(property "MPN" "801-87-006-10-012101"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4588,7 +4601,7 @@
 				)
 			)
 		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC061LFBN-RC/810178"
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/preci-dip/801-87-006-10-012101/4125888"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4633,6 +4646,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7e02a6b0-2d92-43ad-aa3f-7a886a7765ce")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFR" "Preci-Dip"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "023c7d49-7959-48da-b538-f36659e435fa")
 			(effects
 				(font
 					(size 1 1)
@@ -4851,15 +4877,15 @@
 			(uuid "1597920e-591f-4493-b40c-a275d885c870")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x06_P2.54mm_Vertical.step"
+		(model "${VMS_LIBRARIES}/VMS_3DModels/pcb_connector_801-87-006-10-012101.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 -6.35 0.5)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -90)
 			)
 		)
 	)
@@ -4869,7 +4895,7 @@
 		(at 145 122.46)
 		(descr "Through hole straight pin header, 1x04, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x04 2.54mm single row")
-		(property "Reference" "J5"
+		(property "Reference" "J7"
 			(at 0 -2.38 0)
 			(layer "F.SilkS")
 			(uuid "97e2d97c-f4ac-4661-96ef-ff050f7caccd")
@@ -4880,7 +4906,7 @@
 				)
 			)
 		)
-		(property "Value" "MCU6"
+		(property "Value" "310-87-104-41-001101"
 			(at 0 10 0)
 			(layer "F.Fab")
 			(uuid "65c7e8ef-acee-4ecf-a822-b32f920ec483")
@@ -4902,7 +4928,7 @@
 				)
 			)
 		)
-		(property "Description" "4 Position Header Connector 0.100\" (2.54mm) Through Hole Gold"
+		(property "Description" "4 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4910,6 +4936,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC041LFBN-RC/810176"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "75ed3100-1ed7-4af9-8959-8a45319b4279")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4926,7 +4965,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7037-ND"
+		(property "DPN" "1212-1092-ND"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4939,7 +4978,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4952,25 +4991,12 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC041LFBN-RC"
+		(property "MPN" "310-87-104-41-001101"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6402a9b9-3c14-4c2a-ab31-36971477b956")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC041LFBN-RC/810176"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "75ed3100-1ed7-4af9-8959-8a45319b4279")
 			(effects
 				(font
 					(size 1 1)
@@ -5010,6 +5036,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "72805ee4-e5a3-48fb-a2bd-13039b482d17")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC041LFBN-RC/810176"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d7207ace-30d8-4d5c-b56b-f0b9a8b9585b")
 			(effects
 				(font
 					(size 1 1)
@@ -5206,15 +5245,15 @@
 			(uuid "f0ca6a3b-97a5-4a44-afaa-22270afefcac")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x04_P2.54mm_Vertical.step"
+		(model "${VMS_LIBRARIES}/VMS_3DModels/pcb_connector_310-87-104-41-001101.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 -3.75 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -90)
 			)
 		)
 	)
@@ -5224,7 +5263,7 @@
 		(at 138.85 105.815 -90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
-		(property "Reference" "C6"
+		(property "Reference" "C4"
 			(at -2.315 0.1 180)
 			(layer "F.SilkS")
 			(uuid "871b1fad-e981-48d4-ad10-54f2d90bd02f")
@@ -5474,7 +5513,7 @@
 		(at 145 94.69)
 		(descr "Through hole straight pin header, 1x04, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x04 2.54mm single row")
-		(property "Reference" "J14"
+		(property "Reference" "J12"
 			(at 0 -2.38 0)
 			(layer "F.SilkS")
 			(uuid "3f95ff1b-de24-4ebe-b879-9c34acfb6007")
@@ -5485,9 +5524,9 @@
 				)
 			)
 		)
-		(property "Value" "5V"
+		(property "Value" "310-87-104-41-001101"
 			(at 2.85 3.21 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "77028063-46d0-495a-9b03-55691333f3b9")
 			(effects
 				(font
@@ -5507,7 +5546,7 @@
 				)
 			)
 		)
-		(property "Description" "4 Position Header Connector 0.100\" (2.54mm) Through Hole Gold"
+		(property "Description" "4 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5515,6 +5554,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC041LFBN-RC/810176"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "32ea0de8-bd04-4d93-b7c8-88b2f3130ba0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -5531,7 +5583,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7037-ND"
+		(property "DPN" "1212-1092-ND"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5544,7 +5596,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5557,25 +5609,12 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC041LFBN-RC"
+		(property "MPN" "310-87-104-41-001101"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "45ff8266-2204-4127-b3f1-9a28ed7bd69a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC041LFBN-RC/810176"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "32ea0de8-bd04-4d93-b7c8-88b2f3130ba0")
 			(effects
 				(font
 					(size 1 1)
@@ -5615,6 +5654,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "273c8099-5fb9-4bfa-b9ce-ea27dcb14fa5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC041LFBN-RC/810176"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cf906dd7-9202-4289-8136-6cb21a9c5ad9")
 			(effects
 				(font
 					(size 1 1)
@@ -5811,15 +5863,15 @@
 			(uuid "300af4f6-9a50-47fc-b8f1-340babbcc64a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x04_P2.54mm_Vertical.step"
+		(model "${VMS_LIBRARIES}/VMS_3DModels/pcb_connector_310-87-104-41-001101.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 -3.75 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -90)
 			)
 		)
 	)
@@ -5829,7 +5881,7 @@
 		(at 138.8 94.55 -90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
-		(property "Reference" "C20"
+		(property "Reference" "C12"
 			(at -2.35 0 180)
 			(layer "F.SilkS")
 			(uuid "be008cdb-0107-4377-8eb4-b272c00fd512")
@@ -6492,7 +6544,7 @@
 		(at 120.6 108.715 -90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
-		(property "Reference" "C4"
+		(property "Reference" "C3"
 			(at 0.185 1.85 180)
 			(layer "F.SilkS")
 			(uuid "e5d9faa0-b2dd-4d3a-81f5-022f76ab681d")
@@ -6753,7 +6805,7 @@
 				)
 			)
 		)
-		(property "Value" "CN2"
+		(property "Value" "801-87-010-10-012101"
 			(at 11.34 2.28 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6765,7 +6817,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/937/Female_Headers.100_DS.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7135/PdfFile_247581.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6776,7 +6828,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "10 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6800,7 +6852,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7043-ND"
+		(property "DPN" "1212-1197-ND"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6813,7 +6865,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6826,7 +6878,7 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC101LFBN-RC"
+		(property "MPN" "801-87-010-10-012101"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6839,7 +6891,7 @@
 				)
 			)
 		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC101LFBN-RC/810182"
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/preci-dip/801-87-010-10-012101/3757447"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7179,15 +7231,15 @@
 			(uuid "46da7e92-d318-4b1d-bb66-f6444faf7001")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x10_P2.54mm_Vertical.step"
+		(model "${VMS_LIBRARIES}/VMS_3DModels/pcb_connector_801-87-010-10-012101.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 11.5 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -90)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -7197,7 +7249,7 @@
 		(at 122.44 118.76)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
-		(property "Reference" "C16"
+		(property "Reference" "C18"
 			(at -3.14 0.14 0)
 			(layer "F.SilkS")
 			(uuid "6f78b4aa-2a1a-49b2-8340-1812e1160ac8")
@@ -7447,7 +7499,7 @@
 		(at 141.9875 62.5)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R3"
+		(property "Reference" "R8"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
 			(uuid "5b8916ef-870b-4a27-8d46-4dc284ff50cb")
@@ -7665,7 +7717,7 @@
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
-			(net "Net-(D5-A)")
+			(net "Net-(D3-A)")
 			(pintype "passive")
 			(uuid "5f41ddca-cf40-49ed-a78e-ba684c09e591")
 		)
@@ -7697,7 +7749,7 @@
 		(at 134.49 119.16 180)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R26"
+		(property "Reference" "R11"
 			(at -0.71 1.26 0)
 			(layer "F.SilkS")
 			(uuid "e1ba8a6b-48f6-4e93-85e9-6d87b413ee80")
@@ -7915,7 +7967,7 @@
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
-			(net "Net-(J8-Pin_2)")
+			(net "Net-(J17-Pin_2)")
 			(pintype "passive")
 			(uuid "8df67e25-cd96-41bc-8b37-380cd590cca9")
 		)
@@ -8174,7 +8226,7 @@
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
-			(net "Net-(U4-FB)")
+			(net "Net-(U2-FB)")
 			(pintype "passive")
 			(uuid "8d2b84e4-f669-4c6d-b6a8-0935534e548b")
 		)
@@ -8196,7 +8248,7 @@
 		(uuid "6530865d-ff8b-4796-84be-52b2e388f4a7")
 		(at 184.85 75.98 180)
 		(tags "PPPC101LFBN-RC ")
-		(property "Reference" "J2"
+		(property "Reference" "J1"
 			(at 9.74 -2.94 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -8208,7 +8260,7 @@
 				)
 			)
 		)
-		(property "Value" "CN1"
+		(property "Value" "801-87-010-10-012101"
 			(at 12.85 -2.93 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8220,7 +8272,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/937/Female_Headers.100_DS.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7135/PdfFile_247581.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8231,7 +8283,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "10 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8255,7 +8307,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7043-ND"
+		(property "DPN" "1212-1197-ND"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8268,7 +8320,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8281,7 +8333,7 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC101LFBN-RC"
+		(property "MPN" "801-87-010-10-012101"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8294,7 +8346,7 @@
 				)
 			)
 		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC101LFBN-RC/810182"
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/preci-dip/801-87-010-10-012101/3757447"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8529,7 +8581,7 @@
 			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J2-Pin_1)")
+			(net "Net-(J1-Pin_1)")
 			(pinfunction "Pin_1_1")
 			(pintype "passive")
 			(uuid "0a2970a4-08aa-4081-9be9-2c3c6509b83a")
@@ -8540,7 +8592,7 @@
 			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J2-Pin_2)")
+			(net "Net-(J1-Pin_2)")
 			(pinfunction "Pin_2_2")
 			(pintype "passive")
 			(uuid "b8da7300-6238-41e9-8092-c8e2225e71b5")
@@ -8551,7 +8603,7 @@
 			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J2-Pin_3)")
+			(net "Net-(J1-Pin_3)")
 			(pinfunction "Pin_3_3")
 			(pintype "passive")
 			(uuid "9864cb82-cd54-4920-9ad5-5fd5040e50b0")
@@ -8562,7 +8614,7 @@
 			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J2-Pin_4)")
+			(net "Net-(J1-Pin_4)")
 			(pinfunction "Pin_4_4")
 			(pintype "passive")
 			(uuid "8fc4d583-d203-4f36-aff5-0a9f3eb8a040")
@@ -8573,7 +8625,7 @@
 			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J2-Pin_5)")
+			(net "Net-(J1-Pin_5)")
 			(pinfunction "Pin_5_5")
 			(pintype "passive")
 			(uuid "f10e99fb-690c-4edc-b823-c0150ac67b2c")
@@ -8584,7 +8636,7 @@
 			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J2-Pin_6)")
+			(net "Net-(J1-Pin_6)")
 			(pinfunction "Pin_6_6")
 			(pintype "passive")
 			(uuid "c9337633-5b7f-4770-92ec-597f6a2816a6")
@@ -8595,7 +8647,7 @@
 			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J2-Pin_7)")
+			(net "Net-(J1-Pin_7)")
 			(pinfunction "Pin_7_7")
 			(pintype "passive")
 			(uuid "c4f711dc-6ffd-49cf-b06d-15b59bc20e89")
@@ -8606,7 +8658,7 @@
 			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J2-Pin_8)")
+			(net "Net-(J1-Pin_8)")
 			(pinfunction "Pin_8_8")
 			(pintype "passive")
 			(uuid "e325b31c-6838-4db1-a8bd-c7bb8ab3cccc")
@@ -8617,7 +8669,7 @@
 			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J2-Pin_9)")
+			(net "Net-(J1-Pin_9)")
 			(pinfunction "Pin_9_9")
 			(pintype "passive")
 			(uuid "c4e5bf60-2e17-44ee-b103-51a154a9ee7c")
@@ -8628,21 +8680,21 @@
 			(drill 1.016)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J2-Pin_10)")
+			(net "Net-(J1-Pin_10)")
 			(pinfunction "Pin_10_10")
 			(pintype "passive")
 			(uuid "5071263c-9a1f-41bb-bb03-aff9b799c9f9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x10_P2.54mm_Vertical.step"
+		(model "${VMS_LIBRARIES}/VMS_3DModels/pcb_connector_801-87-010-10-012101.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 11.5 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -90)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -8652,7 +8704,7 @@
 		(at 119.5 83 90)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R1"
+		(property "Reference" "R4"
 			(at 0 -1.65 90)
 			(layer "F.SilkS")
 			(uuid "631d6c4c-6e28-4484-a15b-f6654d541263")
@@ -8902,7 +8954,7 @@
 		(at 164.25 104.35 180)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
-		(property "Reference" "C15"
+		(property "Reference" "C16"
 			(at 3.25 0.75 0)
 			(layer "F.SilkS")
 			(uuid "af20a739-dd97-4969-b252-ecad2874f630")
@@ -9152,7 +9204,7 @@
 		(at 156.02 128.42 90)
 		(descr "Through hole straight pin header, 2x07, 1.27mm pitch, double rows")
 		(tags "Through hole pin header THT 2x07 1.27mm double row")
-		(property "Reference" "J11"
+		(property "Reference" "J16"
 			(at 0.635 -1.745 90)
 			(layer "F.SilkS")
 			(uuid "83e43203-06e1-431b-ac64-38fd7b4f32e1")
@@ -9493,7 +9545,7 @@
 			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(J11-NC-Pad1)")
+			(net "unconnected-(J16-NC-Pad1)")
 			(pinfunction "NC_1")
 			(pintype "no_connect")
 			(uuid "fdb81e5a-4766-4c2c-855e-dfc2a585f93a")
@@ -9504,7 +9556,7 @@
 			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(J11-NC-Pad2)")
+			(net "unconnected-(J16-NC-Pad2)")
 			(pinfunction "NC_2")
 			(pintype "no_connect")
 			(uuid "8fb901e2-c164-4f0c-b8ac-5743933ed54d")
@@ -9581,7 +9633,7 @@
 			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(J11-JRCLK{slash}NC-Pad9)")
+			(net "unconnected-(J16-JRCLK{slash}NC-Pad9)")
 			(pinfunction "JRCLK/NC_9")
 			(pintype "input+no_connect")
 			(uuid "a8b0d450-52bd-4a67-ac14-f312bb7992dc")
@@ -9592,7 +9644,7 @@
 			(drill 0.65)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(J11-JTDI{slash}NC-Pad10)")
+			(net "unconnected-(J16-JTDI{slash}NC-Pad10)")
 			(pinfunction "JTDI/NC_10")
 			(pintype "output+no_connect")
 			(uuid "fb3d6343-3bcc-41c9-9e57-1bd94c3257d1")
@@ -9659,7 +9711,7 @@
 		(uuid "7402502a-092d-49a8-ad63-bd203961a76b")
 		(at 134.69 115.91)
 		(tags "ESDCAN03-2BWY ")
-		(property "Reference" "CR2"
+		(property "Reference" "CR3"
 			(at 2.51 -1.11 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -10265,7 +10317,7 @@
 		(uuid "77d54796-a937-41c6-a5ac-e7704b841fed")
 		(at 162.9249 120.2199)
 		(tags "PPPC101LFBN-RC ")
-		(property "Reference" "J13"
+		(property "Reference" "J8"
 			(at -1.9749 2.5301 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -10277,7 +10329,7 @@
 				)
 			)
 		)
-		(property "Value" "MCU2"
+		(property "Value" "801-87-010-10-012101"
 			(at 15.3251 -2.3199 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10289,7 +10341,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/937/Female_Headers.100_DS.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7135/PdfFile_247581.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10300,7 +10352,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "10 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10324,7 +10376,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7043-ND"
+		(property "DPN" "1212-1197-ND"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10337,7 +10389,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10350,7 +10402,7 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC101LFBN-RC"
+		(property "MPN" "801-87-010-10-012101"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10363,7 +10415,7 @@
 				)
 			)
 		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC101LFBN-RC/810182"
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/preci-dip/801-87-010-10-012101/3757447"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10703,15 +10755,15 @@
 			(uuid "5e901ec3-381a-4cf7-bbbb-d7782a04bc23")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x10_P2.54mm_Vertical.step"
+		(model "${VMS_LIBRARIES}/VMS_3DModels/pcb_connector_801-87-010-10-012101.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 11.5 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -90)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -10721,7 +10773,7 @@
 		(at 164.25 101.8 180)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
-		(property "Reference" "C14"
+		(property "Reference" "C15"
 			(at 3.15 0.2 0)
 			(layer "F.SilkS")
 			(uuid "c73f3316-0b6e-4844-9312-d85a5d26838d")
@@ -11974,7 +12026,7 @@
 		(at 125.5 106.865)
 		(descr "Texas Instruments HSOP 9, 1.27mm pitch, 3.9x4.9mm body, exposed pad, thermal vias, DDA0008J (http://www.ti.com/lit/ds/symlink/tps5430.pdf)")
 		(tags "HSOP 1.27")
-		(property "Reference" "U3"
+		(property "Reference" "U1"
 			(at 0 -3.5 0)
 			(layer "F.SilkS")
 			(uuid "d6d7efcf-6e71-44cb-b899-ff63e8d94e98")
@@ -12314,7 +12366,7 @@
 			(at -2.7 1.905)
 			(size 1.55 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "unconnected-(U3-PG-Pad4)")
+			(net "unconnected-(U1-PG-Pad4)")
 			(pinfunction "PG_4")
 			(pintype "open_collector+no_connect")
 			(uuid "d43e3dba-f1a9-4ae7-ac3a-8e5c58338bb4")
@@ -12323,7 +12375,7 @@
 			(at 2.7 1.905)
 			(size 1.55 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U3-FB)")
+			(net "Net-(U1-FB)")
 			(pinfunction "FB_5")
 			(pintype "input")
 			(uuid "ba2d2171-ec5e-4e35-ba22-141c148dafb2")
@@ -12332,7 +12384,7 @@
 			(at 2.7 0.635)
 			(size 1.55 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U3-VCC)")
+			(net "Net-(U1-VCC)")
 			(pinfunction "VCC_6")
 			(pintype "power_out")
 			(uuid "f8907c33-6e0d-46aa-8146-f485d757d765")
@@ -12341,7 +12393,7 @@
 			(at 2.7 -0.635)
 			(size 1.55 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U3-BOOT)")
+			(net "Net-(U1-BOOT)")
 			(pinfunction "BOOT_7")
 			(pintype "input")
 			(uuid "8a85c3ec-c664-44ee-9e8f-5c7f77361325")
@@ -12350,7 +12402,7 @@
 			(at 2.7 -1.905)
 			(size 1.55 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "Net-(U3-SW)")
+			(net "Net-(U1-SW)")
 			(pinfunction "SW_8")
 			(pintype "output")
 			(uuid "f506caeb-215d-4529-ba73-dcd6c4830f36")
@@ -12488,7 +12540,7 @@
 		(at 134.49 121.76)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
-		(property "Reference" "C17"
+		(property "Reference" "C19"
 			(at -0.14 1.64 0)
 			(layer "F.SilkS")
 			(uuid "99da4817-cb03-4fd5-861c-b0e212617158")
@@ -12738,7 +12790,7 @@
 		(at 146 58)
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "LED handsolder")
-		(property "Reference" "D2"
+		(property "Reference" "D4"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
 			(uuid "b8b4cbdb-3bc9-42fd-b532-9f03dd932118")
@@ -13028,7 +13080,7 @@
 			(size 1.15 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "Net-(D2-A)")
+			(net "Net-(D4-A)")
 			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "73dbb50e-b88b-4bf1-8a6b-adfb0c4ceaad")
@@ -13468,7 +13520,7 @@
 		(at 126.54 115.46 180)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R25"
+		(property "Reference" "R10"
 			(at 0.14 1.56 0)
 			(layer "F.SilkS")
 			(uuid "4816a290-87cd-424b-bb40-2c563195ec75")
@@ -13718,7 +13770,7 @@
 		(at 120.6 105.115 90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
-		(property "Reference" "C3"
+		(property "Reference" "C2"
 			(at 0.015 -1.8 180)
 			(layer "F.SilkS")
 			(uuid "0a020b5c-11f4-4a9a-9184-b250c9ca655d")
@@ -14282,7 +14334,7 @@
 		(at 134.28 71.48 -90)
 		(descr "Through hole straight pin header, 1x06, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x06 2.54mm single row")
-		(property "Reference" "J6"
+		(property "Reference" "J5"
 			(at 0 -2.38 90)
 			(layer "F.SilkS")
 			(uuid "00202bbf-0e64-4dd5-95c3-f50e10094ff0")
@@ -14293,7 +14345,7 @@
 				)
 			)
 		)
-		(property "Value" "CN4"
+		(property "Value" "801-87-006-10-012101"
 			(at 0 15.08 90)
 			(layer "F.Fab")
 			(uuid "3363de69-0143-41b6-befd-650b32647db5")
@@ -14304,7 +14356,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/937/Female_Headers.100_DS.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7135/PdfFile_247581.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14315,7 +14367,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "6 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14323,6 +14375,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "Preci-Dip"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b5f56491-a2e7-435d-8722-4aa79c91820b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14339,7 +14404,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7039-ND"
+		(property "DPN" "801-87-006-10-012101-ND"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14352,20 +14417,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "998d7599-4445-435c-b2ee-d939523a00c8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "PPPC061LFBN-RC"
+		(property "MPN" "801-87-006-10-012101"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14378,7 +14430,7 @@
 				)
 			)
 		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC061LFBN-RC/810178"
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/preci-dip/801-87-006-10-012101/4125888"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14430,16 +14482,23 @@
 				)
 			)
 		)
+		(property "MFR" "Preci-Dip"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "998d7599-4445-435c-b2ee-d939523a00c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/c680f550-bfe5-42f9-8c90-97d5c6015124")
 		(sheetname "/")
 		(sheetfile "VCU_Module.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14580,7 +14639,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J6-Pin_1)")
+			(net "Net-(J5-Pin_1)")
 			(pinfunction "Pin_1_1")
 			(pintype "passive")
 			(uuid "b5accf60-edf7-4c5d-9140-de5f1db30e79")
@@ -14591,7 +14650,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J6-Pin_2)")
+			(net "Net-(J5-Pin_2)")
 			(pinfunction "Pin_2_2")
 			(pintype "passive")
 			(uuid "3a77dc2b-1dbc-467a-940a-827e48c22c11")
@@ -14602,7 +14661,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J6-Pin_3)")
+			(net "Net-(J5-Pin_3)")
 			(pinfunction "Pin_3_3")
 			(pintype "passive")
 			(uuid "8efd4649-f2aa-46db-9a0a-1e99aced9369")
@@ -14613,7 +14672,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J6-Pin_4)")
+			(net "Net-(J5-Pin_4)")
 			(pinfunction "Pin_4_4")
 			(pintype "passive")
 			(uuid "1e58c859-b50d-4e0d-b8e5-b5129803de11")
@@ -14624,7 +14683,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J6-Pin_5)")
+			(net "Net-(J5-Pin_5)")
 			(pinfunction "Pin_5_5")
 			(pintype "passive")
 			(uuid "8526d9cd-8f2e-4c4d-9a49-fdf372cb53fa")
@@ -14635,21 +14694,21 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J6-Pin_6)")
+			(net "Net-(J5-Pin_6)")
 			(pinfunction "Pin_6_6")
 			(pintype "passive")
 			(uuid "92ae02a8-c4c7-40e3-8d62-712ad8ed04ab")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x06_P2.54mm_Vertical.step"
+		(model "${VMS_LIBRARIES}/VMS_3DModels/pcb_connector_801-87-006-10-012101.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 -6.35 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 90)
 			)
 		)
 	)
@@ -15205,7 +15264,7 @@
 		(uuid "abb41248-40f3-4df4-a12a-c2f473c4851b")
 		(at 184.16 84.5 180)
 		(tags "PPPC101LFBN-RC ")
-		(property "Reference" "J17"
+		(property "Reference" "J11"
 			(at 22.61 2.45 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -15217,7 +15276,7 @@
 				)
 			)
 		)
-		(property "Value" "MCU4"
+		(property "Value" "801-87-010-10-012101"
 			(at 10.26 2.35 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15229,7 +15288,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/937/Female_Headers.100_DS.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7135/PdfFile_247581.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15240,7 +15299,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "10 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -15264,7 +15323,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7043-ND"
+		(property "DPN" "1212-1197-ND"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15277,7 +15336,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15290,7 +15349,7 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC101LFBN-RC"
+		(property "MPN" "801-87-010-10-012101"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15303,7 +15362,7 @@
 				)
 			)
 		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC101LFBN-RC/810182"
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/preci-dip/801-87-010-10-012101/3757447"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15643,15 +15702,15 @@
 			(uuid "d659fb86-c33c-4ad6-ae1e-3c4e841bfe39")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x10_P2.54mm_Vertical.step"
+		(model "${VMS_LIBRARIES}/VMS_3DModels/pcb_connector_801-87-010-10-012101.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 11.5 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -90)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -15661,7 +15720,7 @@
 		(at 122.39 115.71)
 		(descr "THT pad as test Point, diameter 1.5mm, hole diameter 0.7mm")
 		(tags "test point THT pad")
-		(property "Reference" "TP12"
+		(property "Reference" "TP1"
 			(at -2.64 -1.86 0)
 			(layer "F.SilkS")
 			(uuid "8d4be56e-1bf0-41e1-a2bb-b89b1322be4b")
@@ -15877,7 +15936,7 @@
 		(at 138.4375 97.8 180)
 		(descr "LED SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "LED handsolder")
-		(property "Reference" "D4"
+		(property "Reference" "D2"
 			(at -0.0625 -1.85 0)
 			(layer "F.SilkS")
 			(uuid "d251481c-dc47-491c-b19c-5fcc4f189974")
@@ -16167,7 +16226,7 @@
 			(size 1.15 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "Net-(D4-A)")
+			(net "Net-(D2-A)")
 			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "2b15cba0-1d10-421b-b25f-e2db200ae5b2")
@@ -16190,7 +16249,7 @@
 		(uuid "b04b768b-63ba-4d40-b48d-51a1e1ae0eaa")
 		(at 185.9699 114.3251 90)
 		(tags "PPPC101LFBN-RC ")
-		(property "Reference" "J16"
+		(property "Reference" "J10"
 			(at 6.8251 -2.9699 90)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -16202,7 +16261,7 @@
 				)
 			)
 		)
-		(property "Value" "MCU3"
+		(property "Value" "801-87-010-10-012101"
 			(at 25.4751 0.5301 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16214,7 +16273,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/937/Female_Headers.100_DS.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7135/PdfFile_247581.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -16225,7 +16284,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "10 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -16249,7 +16308,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7043-ND"
+		(property "DPN" "1212-1197-ND"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16262,7 +16321,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16275,7 +16334,7 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC101LFBN-RC"
+		(property "MPN" "801-87-010-10-012101"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16288,7 +16347,7 @@
 				)
 			)
 		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC101LFBN-RC/810182"
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/preci-dip/801-87-010-10-012101/3757447"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16628,15 +16687,15 @@
 			(uuid "e9e77779-1ee5-422a-8f30-e025a4390835")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x10_P2.54mm_Vertical.step"
+		(model "${VMS_LIBRARIES}/VMS_3DModels/pcb_connector_801-87-010-10-012101.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 11.5 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -90)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -16646,7 +16705,7 @@
 		(at 136.75 105.815 -90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
-		(property "Reference" "C7"
+		(property "Reference" "C5"
 			(at -2.315 0.15 180)
 			(layer "F.SilkS")
 			(uuid "5c2d1b96-b3b2-4296-a448-71c8e0eb284f")
@@ -16896,7 +16955,7 @@
 		(at 131.14 115.71)
 		(descr "THT pad as test Point, diameter 1.5mm, hole diameter 0.7mm")
 		(tags "test point THT pad")
-		(property "Reference" "TP14"
+		(property "Reference" "TP3"
 			(at 0 -1.648 0)
 			(layer "F.SilkS")
 			(uuid "9f4b7507-28f2-4fbd-8b20-735e4bd7c276")
@@ -17112,7 +17171,7 @@
 		(at 140.9 94.55 -90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
-		(property "Reference" "C19"
+		(property "Reference" "C11"
 			(at -2.3 0 180)
 			(layer "F.SilkS")
 			(uuid "fc510959-12cf-4285-b4a1-16795d1d70d7")
@@ -17580,7 +17639,7 @@
 			(size 1.05 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.238095)
-			(net "Net-(U3-SW)")
+			(net "Net-(U1-SW)")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "050ad910-df63-4c09-8053-a7af82e108f6")
@@ -17609,10 +17668,11 @@
 		)
 	)
 	(footprint "VMS_Footprints:Cinch_5810132011_PCB_Header"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "c7456ca3-523f-4c92-bc07-598fc2558746")
 		(at 151.91 51.323375)
-		(property "Reference" "J1"
+		(property "Reference" "J2"
 			(at -22.5 -4 0)
 			(layer "F.SilkS")
 			(uuid "84f0df52-f20c-4d31-8d81-744ada70fe6d")
@@ -18313,7 +18373,7 @@
 			(drill 1.27)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J2-Pin_1)")
+			(net "Net-(J1-Pin_1)")
 			(pinfunction "A1_A1")
 			(pintype "passive")
 			(solder_mask_margin 0.102)
@@ -18325,7 +18385,7 @@
 			(drill 1.27)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J2-Pin_2)")
+			(net "Net-(J1-Pin_2)")
 			(pinfunction "A2_A2")
 			(pintype "passive")
 			(solder_mask_margin 0.102)
@@ -18337,7 +18397,7 @@
 			(drill 1.27)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J2-Pin_3)")
+			(net "Net-(J1-Pin_3)")
 			(pinfunction "A3_A3")
 			(pintype "passive")
 			(solder_mask_margin 0.102)
@@ -18349,7 +18409,7 @@
 			(drill 1.27)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J2-Pin_4)")
+			(net "Net-(J1-Pin_4)")
 			(pinfunction "A4_A4")
 			(pintype "passive")
 			(solder_mask_margin 0.102)
@@ -18361,7 +18421,7 @@
 			(drill 1.27)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J2-Pin_5)")
+			(net "Net-(J1-Pin_5)")
 			(pinfunction "A5_A5")
 			(pintype "passive")
 			(solder_mask_margin 0.102)
@@ -18373,7 +18433,7 @@
 			(drill 1.27)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J2-Pin_6)")
+			(net "Net-(J1-Pin_6)")
 			(pinfunction "A6_A6")
 			(pintype "passive")
 			(solder_mask_margin 0.102)
@@ -18385,7 +18445,7 @@
 			(drill 1.27)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J2-Pin_7)")
+			(net "Net-(J1-Pin_7)")
 			(pinfunction "A7_A7")
 			(pintype "passive")
 			(solder_mask_margin 0.102)
@@ -18397,7 +18457,7 @@
 			(drill 1.27)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J2-Pin_8)")
+			(net "Net-(J1-Pin_8)")
 			(pinfunction "A8_A8")
 			(pintype "passive")
 			(solder_mask_margin 0.102)
@@ -18409,7 +18469,7 @@
 			(drill 1.27)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J2-Pin_9)")
+			(net "Net-(J1-Pin_9)")
 			(pinfunction "A9_A9")
 			(pintype "passive")
 			(solder_mask_margin 0.102)
@@ -18421,7 +18481,7 @@
 			(drill 1.27)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J2-Pin_10)")
+			(net "Net-(J1-Pin_10)")
 			(pinfunction "A10_A10")
 			(pintype "passive")
 			(solder_mask_margin 0.102)
@@ -18625,7 +18685,7 @@
 			(drill 1.27)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J6-Pin_1)")
+			(net "Net-(J5-Pin_1)")
 			(pinfunction "B7_B7")
 			(pintype "passive")
 			(solder_mask_margin 0.102)
@@ -18637,7 +18697,7 @@
 			(drill 1.27)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J6-Pin_2)")
+			(net "Net-(J5-Pin_2)")
 			(pinfunction "B8_B8")
 			(pintype "passive")
 			(solder_mask_margin 0.102)
@@ -18649,7 +18709,7 @@
 			(drill 1.27)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J6-Pin_3)")
+			(net "Net-(J5-Pin_3)")
 			(pinfunction "B9_B9")
 			(pintype "passive")
 			(solder_mask_margin 0.102)
@@ -18661,7 +18721,7 @@
 			(drill 1.27)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J6-Pin_4)")
+			(net "Net-(J5-Pin_4)")
 			(pinfunction "B10_B10")
 			(pintype "passive")
 			(solder_mask_margin 0.102)
@@ -18673,7 +18733,7 @@
 			(drill 1.27)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J6-Pin_5)")
+			(net "Net-(J5-Pin_5)")
 			(pinfunction "B11_B11")
 			(pintype "passive")
 			(solder_mask_margin 0.102)
@@ -18685,7 +18745,7 @@
 			(drill 1.27)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "Net-(J6-Pin_6)")
+			(net "Net-(J5-Pin_6)")
 			(pinfunction "B12_B12")
 			(pintype "passive")
 			(solder_mask_margin 0.102)
@@ -19089,7 +19149,7 @@
 		(at 122.39 121.51)
 		(descr "THT pad as test Point, diameter 1.5mm, hole diameter 0.7mm")
 		(tags "test point THT pad")
-		(property "Reference" "TP13"
+		(property "Reference" "TP2"
 			(at -3.34 0.24 0)
 			(layer "F.SilkS")
 			(uuid "9290a7ec-3e84-430c-8a4e-8d9d1beb4e21")
@@ -19305,7 +19365,7 @@
 		(at 148.69 71.5 90)
 		(descr "Through hole straight pin header, 1x04, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x04 2.54mm single row")
-		(property "Reference" "J9"
+		(property "Reference" "J14"
 			(at 0 -2.38 90)
 			(layer "F.SilkS")
 			(uuid "437f1903-e404-43f3-b28f-199b725c521a")
@@ -19316,7 +19376,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "310-87-104-41-001101"
 			(at 0 10 90)
 			(layer "F.Fab")
 			(uuid "168b07e8-ece4-4de0-9599-370ce00da7e1")
@@ -19338,7 +19398,7 @@
 				)
 			)
 		)
-		(property "Description" "4 Position Header Connector 0.100\" (2.54mm) Through Hole Gold"
+		(property "Description" "4 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -19346,6 +19406,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC041LFBN-RC/810176"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0c80ae42-2618-4aad-9f9f-de786eba7ca3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -19362,7 +19435,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7037-ND"
+		(property "DPN" "1212-1092-ND"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19375,7 +19448,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19388,25 +19461,12 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC041LFBN-RC"
+		(property "MPN" "310-87-104-41-001101"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f9029b15-b62a-420b-9fd2-6f137c49089f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC041LFBN-RC/810176"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0c80ae42-2618-4aad-9f9f-de786eba7ca3")
 			(effects
 				(font
 					(size 1 1)
@@ -19446,6 +19506,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5724d6cf-6fe8-4410-b8f8-f8907172b6a8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC041LFBN-RC/810176"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ece8abf-da18-4c18-9b9e-fcee7cc44448")
 			(effects
 				(font
 					(size 1 1)
@@ -19642,15 +19715,15 @@
 			(uuid "682f8ebc-d72e-4c14-b296-3bdddf367d11")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x04_P2.54mm_Vertical.step"
+		(model "${VMS_LIBRARIES}/VMS_3DModels/pcb_connector_310-87-104-41-001101.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 -3.75 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -90)
 			)
 		)
 	)
@@ -19660,7 +19733,7 @@
 		(at 140.95 105.815 -90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
-		(property "Reference" "C8"
+		(property "Reference" "C6"
 			(at -2.365 -0.05 180)
 			(layer "F.SilkS")
 			(uuid "d2a0af40-4209-4771-91af-4b35626f5306")
@@ -19909,7 +19982,7 @@
 		(uuid "d9464428-b0d4-45f9-bbdb-df840590432a")
 		(at 155.5301 96.9249 -90)
 		(tags "PPPC101LFBN-RC ")
-		(property "Reference" "J12"
+		(property "Reference" "J6"
 			(at 23.6751 2.9801 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -19921,7 +19994,7 @@
 				)
 			)
 		)
-		(property "Value" "MCU1"
+		(property "Value" "801-87-010-10-012101"
 			(at 16.8751 3.6801 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19933,7 +20006,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/937/Female_Headers.100_DS.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7135/PdfFile_247581.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -19944,7 +20017,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "10 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -19968,7 +20041,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7043-ND"
+		(property "DPN" "1212-1197-ND"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19981,7 +20054,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
+		(property "MFR" "Preci-Dip"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19994,7 +20067,7 @@
 				)
 			)
 		)
-		(property "MPN" "PPPC101LFBN-RC"
+		(property "MPN" "801-87-010-10-012101"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20007,7 +20080,7 @@
 				)
 			)
 		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC101LFBN-RC/810182"
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/preci-dip/801-87-010-10-012101/3757447"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20347,15 +20420,15 @@
 			(uuid "4deee2f4-aa1f-4aab-ad45-b3427c9226d4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x10_P2.54mm_Vertical.step"
+		(model "${VMS_LIBRARIES}/VMS_3DModels/pcb_connector_801-87-010-10-012101.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 11.5 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -90)
+				(xyz -90 -0 -0)
 			)
 		)
 	)
@@ -20365,7 +20438,7 @@
 		(at 175.1 90.5 -90)
 		(descr "Through hole straight pin header, 1x06, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x06 2.54mm single row")
-		(property "Reference" "J7"
+		(property "Reference" "J9"
 			(at 0 -2.38 90)
 			(layer "F.SilkS")
 			(uuid "539cd675-f6e6-4b53-a068-34ccb7395907")
@@ -20376,7 +20449,7 @@
 				)
 			)
 		)
-		(property "Value" "MCU5"
+		(property "Value" "801-87-006-10-012101"
 			(at -0.15 16.35 0)
 			(layer "F.Fab")
 			(uuid "6edfba24-da67-4466-b1e6-f99a66b59f7b")
@@ -20387,7 +20460,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/937/Female_Headers.100_DS.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7135/PdfFile_247581.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -20398,7 +20471,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "6 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -20406,6 +20479,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "Preci-Dip"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "04af5bb3-7bf7-402b-a7de-b1aac9baf677")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -20422,7 +20508,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7039-ND"
+		(property "DPN" "801-87-006-10-012101-ND"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20435,20 +20521,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "04af5bb3-7bf7-402b-a7de-b1aac9baf677")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "PPPC061LFBN-RC"
+		(property "MPN" "801-87-006-10-012101"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20461,7 +20534,7 @@
 				)
 			)
 		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC061LFBN-RC/810178"
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/preci-dip/801-87-006-10-012101/4125888"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20506,6 +20579,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c15a5d3b-b4ef-47d1-b515-249fe5fb420f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFR" "Preci-Dip"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9a976c6d-8c7d-4884-8a76-c59369b7b70a")
 			(effects
 				(font
 					(size 1 1)
@@ -20724,15 +20810,15 @@
 			(uuid "1a5a8ae7-e9b1-40f0-921a-19d3661e2f06")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x06_P2.54mm_Vertical.step"
+		(model "${VMS_LIBRARIES}/VMS_3DModels/pcb_connector_801-87-006-10-012101.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 -6.35 0.5)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -90)
 			)
 		)
 	)
@@ -20742,7 +20828,7 @@
 		(at 140.225 71.5 90)
 		(descr "Through hole straight pin header, 1x02, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x02 2.54mm single row")
-		(property "Reference" "J10"
+		(property "Reference" "J13"
 			(at 0 -2.38 90)
 			(layer "F.SilkS")
 			(uuid "cbefeeba-edb7-49d4-8d2f-4b8382ba1090")
@@ -20753,8 +20839,8 @@
 				)
 			)
 		)
-		(property "Value" "12V"
-			(at 0 4.92 90)
+		(property "Value" "310-83-102-41-001101-ND"
+			(at -2.5 0.675 180)
 			(layer "F.Fab")
 			(uuid "d15cb21b-a50b-4cbf-a6c0-cb47e7ab17e5")
 			(effects
@@ -20764,7 +20850,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/937/Female_Headers.100_DS.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8890/PdfFile_256753.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -20775,7 +20861,7 @@
 				)
 			)
 		)
-		(property "Description" "2 Position Header Connector 0.100\" (2.54mm) Through Hole Gold"
+		(property "Description" "2 Position Socket Connector 0.100\" (2.54mm) Through Hole Gold"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -20783,6 +20869,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "Preci-Dip"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ecc3996-1128-472f-a1a4-4b5ddd9511bf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -20799,7 +20898,7 @@
 				)
 			)
 		)
-		(property "DPN" "S7035-ND"
+		(property "DPN" "310-83-102-41-001101-ND"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20812,20 +20911,7 @@
 				)
 			)
 		)
-		(property "MFR" "Sullins Connector Solutions"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0ecc3996-1128-472f-a1a4-4b5ddd9511bf")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "PPPC021LFBN-RC"
+		(property "MPN" "310-83-102-41-001101"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20838,7 +20924,7 @@
 				)
 			)
 		)
-		(property "Purchase Link" "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC021LFBN-RC/810174"
+		(property "Purchase Link" "https://www.digikey.com/en/products/detail/preci-dip/310-83-102-41-001101/4095638"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20883,6 +20969,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "217317bc-ed55-49f4-b0a4-daaafa4f86ed")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFR" "Preci-Dip"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37600b44-9eb7-4f78-a44c-4260def1303b")
 			(effects
 				(font
 					(size 1 1)
@@ -21057,15 +21156,15 @@
 			(uuid "381c0a9b-c96a-46bf-b754-f5ad2d7e8722")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x02_P2.54mm_Vertical.step"
+		(model "${VMS_LIBRARIES}/VMS_3DModels/pcb_connector_310-83-102-41-001101.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 -1.25 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -90)
 			)
 		)
 	)
@@ -21325,7 +21424,7 @@
 		(at 130.5 94.55 -90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
-		(property "Reference" "C18"
+		(property "Reference" "C8"
 			(at -2.35 0.4 180)
 			(layer "F.SilkS")
 			(uuid "ccb45cbb-6bdf-4ec2-b867-bec8215b2db7")
@@ -21543,7 +21642,7 @@
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U4-SW)")
+			(net "Net-(U2-SW)")
 			(pintype "passive")
 			(uuid "9bac0345-3368-4117-8132-a62c1ee0c043")
 		)
@@ -21552,7 +21651,7 @@
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U4-BOOT)")
+			(net "Net-(U2-BOOT)")
 			(pintype "passive")
 			(uuid "058bfef3-e0cd-42b6-a7df-f2cbebca300b")
 		)
@@ -21575,7 +21674,7 @@
 		(at 155 76.5 -90)
 		(descr "tactile push button, 6x6mm e.g. PHAP33xx series, height=4.3mm")
 		(tags "tact sw push 6mm")
-		(property "Reference" "SW2"
+		(property "Reference" "SW1"
 			(at 3.25 -2 90)
 			(layer "F.SilkS")
 			(uuid "e373fee8-c922-4ec7-8740-09017ab7d5cd")
@@ -22033,7 +22132,7 @@
 		(at 134.7375 97.8 180)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R8"
+		(property "Reference" "R6"
 			(at 0 -1.65 0)
 			(layer "F.SilkS")
 			(uuid "5fbf6d73-4594-47c0-9f4e-33ab8c215c1a")
@@ -22251,7 +22350,7 @@
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
-			(net "Net-(D4-A)")
+			(net "Net-(D2-A)")
 			(pintype "passive")
 			(uuid "38b7ae5f-3b29-4431-a8ab-9959f1314c2f")
 		)
@@ -22283,7 +22382,7 @@
 		(at 120.65 93.95 90)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
-		(property "Reference" "C10"
+		(property "Reference" "C9"
 			(at 0 -1.68 90)
 			(layer "F.SilkS")
 			(uuid "01623b6b-163c-424d-9c08-12e8b3103d42")
@@ -22533,7 +22632,7 @@
 		(at 133.35 95.7)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
-		(property "Reference" "C12"
+		(property "Reference" "C14"
 			(at -2.15 0.75 0)
 			(layer "F.SilkS")
 			(uuid "cca20329-922e-4b19-8e50-0a4f5663d7f8")
@@ -22751,7 +22850,7 @@
 			(size 1 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(U4-VCC)")
+			(net "Net-(U2-VCC)")
 			(pintype "passive")
 			(uuid "d18c61ee-bb61-4306-85d7-c3c4fa391d65")
 		)
@@ -23001,7 +23100,7 @@
 			(size 1.05 1.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.238095)
-			(net "Net-(U4-SW)")
+			(net "Net-(U2-SW)")
 			(pinfunction "1_1")
 			(pintype "passive")
 			(uuid "1d21a3fc-d6ce-42c5-8d6d-f227758961e2")
@@ -23035,7 +23134,7 @@
 		(at 131.1 109.065)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R4"
+		(property "Reference" "R1"
 			(at -0.05 1.685 0)
 			(layer "F.SilkS")
 			(uuid "2caf786e-74ae-4ffb-8b39-3cb7807258d5")
@@ -23253,7 +23352,7 @@
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
-			(net "Net-(U3-FB)")
+			(net "Net-(U1-FB)")
 			(pintype "passive")
 			(uuid "e32888ec-d046-4f84-b262-92280916dd6f")
 		)
@@ -23289,6 +23388,7 @@
 			(type solid)
 		)
 		(fill no)
+		(locked yes)
 		(layer "Edge.Cuts")
 		(uuid "7200bbc0-5074-4161-9ad3-8529f8bc21a7")
 	)
@@ -23368,6 +23468,42 @@
 		(at 116.5 154.5 0)
 		(layer "F.SilkS")
 		(uuid "6d90a836-2ce8-4850-af8c-38ed1d552e25")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.125)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "12V"
+		(at 140.1 69.7 0)
+		(layer "F.SilkS")
+		(uuid "5f4497f6-8ab9-482c-82b3-3de9e98fc594")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.125)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "3V"
+		(at 146.65 116.35 0)
+		(layer "F.SilkS")
+		(uuid "3c3720cf-2fd3-4dda-a067-f0f4955aff56")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.125)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "5V"
+		(at 147 100.95 0)
+		(layer "F.SilkS")
+		(uuid "af23731c-3da4-4e12-a99d-b81a9ad22a12")
 		(effects
 			(font
 				(size 1 1)
@@ -24510,7 +24646,7 @@
 		(end 130.1875 109.065)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U3-FB)")
+		(net "Net-(U1-FB)")
 		(uuid "070e60ed-1e10-4fcf-a43f-74a38e856976")
 	)
 	(segment
@@ -24518,7 +24654,7 @@
 		(end 128.5125 110.815)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U3-FB)")
+		(net "Net-(U1-FB)")
 		(uuid "3ed20ed5-e99d-4dc3-b2b2-28004a98913f")
 	)
 	(segment
@@ -24526,7 +24662,7 @@
 		(end 128.2 110.5025)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U3-FB)")
+		(net "Net-(U1-FB)")
 		(uuid "56e719c7-25dc-44a9-ab99-18c83ee68393")
 	)
 	(segment
@@ -24534,7 +24670,7 @@
 		(end 129.8925 108.77)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U3-FB)")
+		(net "Net-(U1-FB)")
 		(uuid "599f2124-1a66-45c2-9459-cbad12f11893")
 	)
 	(segment
@@ -24694,7 +24830,7 @@
 		(end 128.6 99.45)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U4-FB)")
+		(net "Net-(U2-FB)")
 		(uuid "0957b953-b4eb-488b-8073-495d2b82785a")
 	)
 	(segment
@@ -24702,7 +24838,7 @@
 		(end 130.2875 97.8)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U4-FB)")
+		(net "Net-(U2-FB)")
 		(uuid "4050fb0f-7d83-4a7e-91f8-2d434e1263e6")
 	)
 	(segment
@@ -24710,7 +24846,7 @@
 		(end 129.9925 97.505)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U4-FB)")
+		(net "Net-(U2-FB)")
 		(uuid "dc53bca9-09d1-479c-a447-6ea915f674cd")
 	)
 	(segment
@@ -24718,7 +24854,7 @@
 		(end 128.6 98.45)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U4-FB)")
+		(net "Net-(U2-FB)")
 		(uuid "e7b56dd8-1df7-4cfa-af28-b2c92186b138")
 	)
 	(segment
@@ -24726,7 +24862,7 @@
 		(end 128.3 98.15)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U4-FB)")
+		(net "Net-(U2-FB)")
 		(uuid "ee47cb3f-cff6-4a62-8255-38a3f98f0917")
 	)
 	(segment
@@ -25230,7 +25366,7 @@
 		(end 138.49 118.495)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(J8-Pin_2)")
+		(net "Net-(J17-Pin_2)")
 		(uuid "1ea1b650-4204-41cd-b031-b809e25f8506")
 	)
 	(segment
@@ -25238,7 +25374,7 @@
 		(end 137.825 119.16)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(J8-Pin_2)")
+		(net "Net-(J17-Pin_2)")
 		(uuid "73f91b87-be6c-4ff9-af2e-6d6eca497dd6")
 	)
 	(segment
@@ -25246,7 +25382,7 @@
 		(end 130.405 104.96)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U3-SW)")
+		(net "Net-(U1-SW)")
 		(uuid "522fbd03-ccb5-4053-b83f-85d01b927cba")
 	)
 	(segment
@@ -25254,7 +25390,7 @@
 		(end 130.5 104.865)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U3-SW)")
+		(net "Net-(U1-SW)")
 		(uuid "543b0283-2dde-4b25-ab0a-55117a981213")
 	)
 	(segment
@@ -25262,7 +25398,7 @@
 		(end 132.35 104.865)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U3-SW)")
+		(net "Net-(U1-SW)")
 		(uuid "c855c90e-a656-49fd-859e-146016e9eeff")
 	)
 	(segment
@@ -25270,7 +25406,7 @@
 		(end 132.45 104.965)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U3-SW)")
+		(net "Net-(U1-SW)")
 		(uuid "f83ccfc2-5562-4032-9548-0e522ab8554e")
 	)
 	(segment
@@ -25278,7 +25414,7 @@
 		(end 129.35 106.7)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U3-BOOT)")
+		(net "Net-(U1-BOOT)")
 		(uuid "106e8276-6e2e-4180-a757-f158ab27e5d6")
 	)
 	(segment
@@ -25286,7 +25422,7 @@
 		(end 129.45 106.8)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U3-BOOT)")
+		(net "Net-(U1-BOOT)")
 		(uuid "3d44290a-8d78-41d1-abf5-0703e31f0ceb")
 	)
 	(segment
@@ -25294,7 +25430,7 @@
 		(end 129.35 106.25)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U3-BOOT)")
+		(net "Net-(U1-BOOT)")
 		(uuid "9294809e-1038-4241-bb33-43954fe65fa7")
 	)
 	(segment
@@ -25302,7 +25438,7 @@
 		(end 130.5 106.765)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U3-BOOT)")
+		(net "Net-(U1-BOOT)")
 		(uuid "ce2c1104-f5c8-4e93-ac3c-b84cee73792a")
 	)
 	(segment
@@ -25310,7 +25446,7 @@
 		(end 130.465 106.8)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U3-BOOT)")
+		(net "Net-(U1-BOOT)")
 		(uuid "d2fa93d8-0bd1-4372-80de-79998df0a109")
 	)
 	(segment
@@ -25318,7 +25454,7 @@
 		(end 129.33 106.23)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U3-BOOT)")
+		(net "Net-(U1-BOOT)")
 		(uuid "ed3ed941-e1c5-4438-bbeb-f81847895e6c")
 	)
 	(segment
@@ -25326,7 +25462,7 @@
 		(end 146.65 62.2375)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(D2-A)")
+		(net "Net-(D4-A)")
 		(uuid "1df03e7a-fcf2-425b-a8ed-d41f2da4bab7")
 	)
 	(segment
@@ -25334,7 +25470,7 @@
 		(end 146.9125 62.5)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(D2-A)")
+		(net "Net-(D4-A)")
 		(uuid "31683018-1ac3-4f55-8d78-1fe274e7cbf1")
 	)
 	(segment
@@ -25342,7 +25478,7 @@
 		(end 147 59.2)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(D2-A)")
+		(net "Net-(D4-A)")
 		(uuid "4f614510-111c-4a00-8e16-2df5cd428c24")
 	)
 	(segment
@@ -25350,7 +25486,7 @@
 		(end 147.025 59.175)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(D2-A)")
+		(net "Net-(D4-A)")
 		(uuid "a2add552-f58f-4ffe-aa6c-d2deedd360d6")
 	)
 	(via
@@ -25358,7 +25494,7 @@
 		(size 0.508)
 		(drill 0.254)
 		(layers "F.Cu" "B.Cu")
-		(net "Net-(D2-A)")
+		(net "Net-(D4-A)")
 		(uuid "4dedfefe-a058-4114-80e6-42103965d443")
 	)
 	(via
@@ -25366,7 +25502,7 @@
 		(size 0.508)
 		(drill 0.254)
 		(layers "F.Cu" "B.Cu")
-		(net "Net-(D2-A)")
+		(net "Net-(D4-A)")
 		(uuid "dd5582a2-fef6-4b11-b817-8ae5ede9df92")
 	)
 	(segment
@@ -25374,7 +25510,7 @@
 		(end 146.65 61.25)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "Net-(D2-A)")
+		(net "Net-(D4-A)")
 		(uuid "76a252b7-3cf3-41a3-aff7-793f53c21af7")
 	)
 	(segment
@@ -25382,7 +25518,7 @@
 		(end 146.85 61.25)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "Net-(D2-A)")
+		(net "Net-(D4-A)")
 		(uuid "a0d0e70d-2deb-49c2-8c86-6773d4ba86a6")
 	)
 	(segment
@@ -25390,7 +25526,7 @@
 		(end 147 61.1)
 		(width 0.25)
 		(layer "B.Cu")
-		(net "Net-(D2-A)")
+		(net "Net-(D4-A)")
 		(uuid "c8579aa3-0a77-46da-81b2-c4b54b258969")
 	)
 	(segment
@@ -26686,7 +26822,7 @@
 		(end 131.6274 96.02716)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U4-VCC)")
+		(net "Net-(U2-VCC)")
 		(uuid "004faa6b-e45e-4873-ba26-2121887f610f")
 	)
 	(segment
@@ -26694,7 +26830,7 @@
 		(end 128.565 96.5)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U4-VCC)")
+		(net "Net-(U2-VCC)")
 		(uuid "080bd4d7-9f09-476c-bffb-2a162fdb471e")
 	)
 	(segment
@@ -26702,7 +26838,7 @@
 		(end 128.3 96.235)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U4-VCC)")
+		(net "Net-(U2-VCC)")
 		(uuid "4787085e-bb1f-49d7-a7c1-5131d438056e")
 	)
 	(segment
@@ -26710,7 +26846,7 @@
 		(end 131.25216 96.4024)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U4-VCC)")
+		(net "Net-(U2-VCC)")
 		(uuid "54a7d41b-3b80-4326-8100-09200641017c")
 	)
 	(segment
@@ -26718,7 +26854,7 @@
 		(end 130.65 96.5)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U4-VCC)")
+		(net "Net-(U2-VCC)")
 		(uuid "930df5a6-ce25-481a-9fdc-abeda7e4b41e")
 	)
 	(segment
@@ -26726,7 +26862,7 @@
 		(end 131.6274 95.7)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U4-VCC)")
+		(net "Net-(U2-VCC)")
 		(uuid "98b8e794-823f-4250-b098-f94d2c0bb777")
 	)
 	(segment
@@ -26734,7 +26870,7 @@
 		(end 130.7476 96.4024)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U4-VCC)")
+		(net "Net-(U2-VCC)")
 		(uuid "d5d7ae14-4876-45e7-a2e6-02550ba145e5")
 	)
 	(segment
@@ -26742,7 +26878,7 @@
 		(end 129.75 95.5)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U4-BOOT)")
+		(net "Net-(U2-BOOT)")
 		(uuid "106b2e8c-4541-4a32-9162-b958186c1ea1")
 	)
 	(segment
@@ -26750,7 +26886,7 @@
 		(end 128.3 94.965)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U4-BOOT)")
+		(net "Net-(U2-BOOT)")
 		(uuid "4ac3221c-00e8-4dc7-8986-41ca400be1f2")
 	)
 	(segment
@@ -26758,7 +26894,7 @@
 		(end 129.215 94.965)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U4-BOOT)")
+		(net "Net-(U2-BOOT)")
 		(uuid "6a8f409b-0d83-4c66-b8ab-92b86729d8a8")
 	)
 	(segment
@@ -26766,7 +26902,7 @@
 		(end 130.405 93.695)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U4-SW)")
+		(net "Net-(U2-SW)")
 		(uuid "39da6851-9a2e-43b2-837f-b4eee6078dc0")
 	)
 	(segment
@@ -26774,7 +26910,7 @@
 		(end 132.45 93.7)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U4-SW)")
+		(net "Net-(U2-SW)")
 		(uuid "b282bff5-5ad8-4151-8c82-60ff7a42f031")
 	)
 	(segment
@@ -26782,7 +26918,7 @@
 		(end 130.5 93.6)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U4-SW)")
+		(net "Net-(U2-SW)")
 		(uuid "d9cc7bc1-bba6-4a7a-bc03-68588fa8bb67")
 	)
 	(segment
@@ -26790,7 +26926,7 @@
 		(end 132.35 93.6)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U4-SW)")
+		(net "Net-(U2-SW)")
 		(uuid "eb2cea79-c3af-4a8f-9d50-92415871e0ef")
 	)
 	(segment
@@ -26926,7 +27062,7 @@
 		(end 140.975 62.3875)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(D5-A)")
+		(net "Net-(D3-A)")
 		(uuid "7ffbc69a-77ee-4daf-9ac0-a1ce595497ea")
 	)
 	(segment
@@ -26934,7 +27070,7 @@
 		(end 141.0875 62.5)
 		(width 0.25)
 		(layer "F.Cu")
-		(net "Net-(D5-A)")
+		(net "Net-(D3-A)")
 		(uuid "d7f60fb6-b849-4b2c-8666-884fa158a43e")
 	)
 	(segment
@@ -26942,7 +27078,7 @@
 		(end 130.8826 107.6674)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U3-VCC)")
+		(net "Net-(U1-VCC)")
 		(uuid "96290a49-57e7-4290-91d9-797707e6496d")
 	)
 	(segment
@@ -26950,7 +27086,7 @@
 		(end 130.85 107.7)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U3-VCC)")
+		(net "Net-(U1-VCC)")
 		(uuid "a5b7e857-9626-4446-ac56-462d6b051004")
 	)
 	(segment
@@ -26958,7 +27094,7 @@
 		(end 132.45 107.015)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U3-VCC)")
+		(net "Net-(U1-VCC)")
 		(uuid "a804a0a8-94d1-41da-bc45-bab89541d135")
 	)
 	(segment
@@ -26966,7 +27102,7 @@
 		(end 131.6274 107.015)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U3-VCC)")
+		(net "Net-(U1-VCC)")
 		(uuid "d8df76cb-bb11-4160-b4e7-910dce4ee340")
 	)
 	(segment
@@ -26974,7 +27110,7 @@
 		(end 131.25216 107.6674)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U3-VCC)")
+		(net "Net-(U1-VCC)")
 		(uuid "de97c3c2-2ba0-4ffd-a355-a8b6d54b6e1b")
 	)
 	(segment
@@ -26982,7 +27118,7 @@
 		(end 131.6274 107.29216)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U3-VCC)")
+		(net "Net-(U1-VCC)")
 		(uuid "e36b4b68-ce47-42ce-ab0a-216e2d442f55")
 	)
 	(segment
@@ -26990,7 +27126,7 @@
 		(end 128.4 107.7)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(U3-VCC)")
+		(net "Net-(U1-VCC)")
 		(uuid "e69e4e03-adc7-4463-958e-2f5ce6c3e5c1")
 	)
 	(segment
@@ -27590,7 +27726,7 @@
 		(end 192.3 68.53)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_1)")
+		(net "Net-(J1-Pin_1)")
 		(uuid "58b434c3-6331-429d-851f-7bf30d2f7ac5")
 	)
 	(segment
@@ -27598,7 +27734,7 @@
 		(end 192.3 63.403375)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_1)")
+		(net "Net-(J1-Pin_1)")
 		(uuid "ce41bd76-79f6-444a-92a1-309ef4c301eb")
 	)
 	(segment
@@ -27606,7 +27742,7 @@
 		(end 188.8 63.403375)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_2)")
+		(net "Net-(J1-Pin_2)")
 		(uuid "9ac89da4-6de5-49c4-bda5-fe5900d1c281")
 	)
 	(segment
@@ -27614,7 +27750,7 @@
 		(end 188.8 69.49)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_2)")
+		(net "Net-(J1-Pin_2)")
 		(uuid "d227750c-39a4-4574-95d2-b302ad862212")
 	)
 	(segment
@@ -27622,7 +27758,7 @@
 		(end 181.05 74.7)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_3)")
+		(net "Net-(J1-Pin_3)")
 		(uuid "017d1b67-e8d6-4c65-853f-a5e0cc001188")
 	)
 	(segment
@@ -27630,7 +27766,7 @@
 		(end 181.05 67.653375)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_3)")
+		(net "Net-(J1-Pin_3)")
 		(uuid "2c545306-376e-4353-bc06-5791242df308")
 	)
 	(segment
@@ -27638,7 +27774,7 @@
 		(end 185.3 63.403375)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_3)")
+		(net "Net-(J1-Pin_3)")
 		(uuid "99cfc98c-0a8a-400f-be2e-c40044755e6d")
 	)
 	(segment
@@ -27646,7 +27782,7 @@
 		(end 178.5 66.703375)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_4)")
+		(net "Net-(J1-Pin_4)")
 		(uuid "444b48e3-b7d3-4c6c-b8a5-2f847838c9aa")
 	)
 	(segment
@@ -27654,7 +27790,7 @@
 		(end 181.8 63.403375)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_4)")
+		(net "Net-(J1-Pin_4)")
 		(uuid "5fe34487-4753-4e67-8fc3-7f7ba46ce5d6")
 	)
 	(segment
@@ -27662,7 +27798,7 @@
 		(end 178.5 74.71)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_4)")
+		(net "Net-(J1-Pin_4)")
 		(uuid "7513d635-71f6-4115-8a1f-45a6d9299279")
 	)
 	(segment
@@ -27670,7 +27806,7 @@
 		(end 178.3 63.403375)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_5)")
+		(net "Net-(J1-Pin_5)")
 		(uuid "30736aee-5102-4c64-a859-86890c85831d")
 	)
 	(segment
@@ -27678,7 +27814,7 @@
 		(end 175.95 65.753375)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_5)")
+		(net "Net-(J1-Pin_5)")
 		(uuid "5085b1a8-e3bb-4971-813f-b548105cf750")
 	)
 	(segment
@@ -27686,7 +27822,7 @@
 		(end 175.95 74.72)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_5)")
+		(net "Net-(J1-Pin_5)")
 		(uuid "687d4816-6c60-4028-97ac-bea8b0a6a9ed")
 	)
 	(segment
@@ -27694,7 +27830,7 @@
 		(end 173.5 64.703375)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_6)")
+		(net "Net-(J1-Pin_6)")
 		(uuid "08729cad-9e3a-40a0-9b66-3fb358a25c44")
 	)
 	(segment
@@ -27702,7 +27838,7 @@
 		(end 174.8 63.403375)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_6)")
+		(net "Net-(J1-Pin_6)")
 		(uuid "19a98895-3ee7-4b86-8b34-6460e6ea811e")
 	)
 	(segment
@@ -27710,7 +27846,7 @@
 		(end 173.5 74.63)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_6)")
+		(net "Net-(J1-Pin_6)")
 		(uuid "2f1f381d-2652-4f02-8ec4-8e73b9c1d18e")
 	)
 	(segment
@@ -27718,7 +27854,7 @@
 		(end 170.85 63.853375)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_7)")
+		(net "Net-(J1-Pin_7)")
 		(uuid "4777a5a9-d089-4d30-a69f-6076c880c9e3")
 	)
 	(segment
@@ -27726,7 +27862,7 @@
 		(end 171.3 63.403375)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_7)")
+		(net "Net-(J1-Pin_7)")
 		(uuid "58ca2cb8-c8f0-481b-b24f-17bc3cd0846f")
 	)
 	(segment
@@ -27734,7 +27870,7 @@
 		(end 170.85 74.74)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_7)")
+		(net "Net-(J1-Pin_7)")
 		(uuid "98fc6145-67bb-4c7c-af79-3a0b38d734e7")
 	)
 	(segment
@@ -27742,7 +27878,7 @@
 		(end 168.35 63.953375)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_8)")
+		(net "Net-(J1-Pin_8)")
 		(uuid "236a0466-2a25-42b2-acdc-e1d32ab27ae9")
 	)
 	(segment
@@ -27750,7 +27886,7 @@
 		(end 168.35 74.7)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_8)")
+		(net "Net-(J1-Pin_8)")
 		(uuid "24da7137-8782-4e55-9bdb-f82824fdabc7")
 	)
 	(segment
@@ -27758,7 +27894,7 @@
 		(end 167.8 63.403375)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_8)")
+		(net "Net-(J1-Pin_8)")
 		(uuid "ee38e3be-809b-4f48-bdc9-a5a11dc9cfbe")
 	)
 	(segment
@@ -27766,7 +27902,7 @@
 		(end 165.8 74.71)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_9)")
+		(net "Net-(J1-Pin_9)")
 		(uuid "04486fb4-3d88-47c8-94c6-841effe8c75f")
 	)
 	(segment
@@ -27774,7 +27910,7 @@
 		(end 165.8 64.903375)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_9)")
+		(net "Net-(J1-Pin_9)")
 		(uuid "1e859e5e-7df7-4a4c-93b4-173b1c8bc3db")
 	)
 	(segment
@@ -27782,7 +27918,7 @@
 		(end 164.3 63.403375)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_9)")
+		(net "Net-(J1-Pin_9)")
 		(uuid "93f1aea7-1b36-47c0-b571-62e750582088")
 	)
 	(segment
@@ -27790,7 +27926,7 @@
 		(end 160.8 63.403375)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_10)")
+		(net "Net-(J1-Pin_10)")
 		(uuid "0b5e467f-9707-462d-9efe-99b102979eb7")
 	)
 	(segment
@@ -27798,7 +27934,7 @@
 		(end 160.8 74.79)
 		(width 0.5)
 		(layer "B.Cu")
-		(net "Net-(J2-Pin_10)")
+		(net "Net-(J1-Pin_10)")
 		(uuid "78715b65-a9db-4587-a29d-7a7a779c1491")
 	)
 	(segment
@@ -29718,7 +29854,7 @@
 		(end 136.03 59.403375)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(J6-Pin_1)")
+		(net "Net-(J5-Pin_1)")
 		(uuid "aacb62eb-b93f-4ec0-9ed4-920d75c9f597")
 	)
 	(segment
@@ -29726,7 +29862,7 @@
 		(end 134.65 71.11)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(J6-Pin_1)")
+		(net "Net-(J5-Pin_1)")
 		(uuid "dddf7bcd-f167-4077-8fc8-be7ffbebd4c2")
 	)
 	(segment
@@ -29734,7 +29870,7 @@
 		(end 134.65 60.783375)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(J6-Pin_1)")
+		(net "Net-(J5-Pin_1)")
 		(uuid "df5e136f-cb6a-4ba0-85b6-cd90fc325aff")
 	)
 	(segment
@@ -29742,7 +29878,7 @@
 		(end 132.53 59.403375)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(J6-Pin_2)")
+		(net "Net-(J5-Pin_2)")
 		(uuid "5ee536ec-3726-451f-9f06-67eed05e1c80")
 	)
 	(segment
@@ -29750,7 +29886,7 @@
 		(end 133.9 60.773375)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(J6-Pin_2)")
+		(net "Net-(J5-Pin_2)")
 		(uuid "7398ff4c-2f8c-4f26-824e-60b5e083a16c")
 	)
 	(segment
@@ -29758,7 +29894,7 @@
 		(end 133.9 69.32)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(J6-Pin_2)")
+		(net "Net-(J5-Pin_2)")
 		(uuid "87192d63-0815-4a7f-801b-fbc9d38f77c6")
 	)
 	(segment
@@ -29766,7 +29902,7 @@
 		(end 130.45 60.823375)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(J6-Pin_3)")
+		(net "Net-(J5-Pin_3)")
 		(uuid "428b5c2f-aae7-4e79-a85a-863a48043234")
 	)
 	(segment
@@ -29774,7 +29910,7 @@
 		(end 130.45 70.23)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(J6-Pin_3)")
+		(net "Net-(J5-Pin_3)")
 		(uuid "a69e7e45-1451-4388-932c-2909bcd3b1b8")
 	)
 	(segment
@@ -29782,7 +29918,7 @@
 		(end 129.03 59.403375)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(J6-Pin_3)")
+		(net "Net-(J5-Pin_3)")
 		(uuid "cc5bc098-b14b-4d26-b344-eebc8b79aedf")
 	)
 	(segment
@@ -29790,7 +29926,7 @@
 		(end 127.51 61.383375)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(J6-Pin_4)")
+		(net "Net-(J5-Pin_4)")
 		(uuid "1d221afb-044c-4998-87d6-01d142824a8f")
 	)
 	(segment
@@ -29798,7 +29934,7 @@
 		(end 127.51 70.63)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(J6-Pin_4)")
+		(net "Net-(J5-Pin_4)")
 		(uuid "970fb965-91c0-4e02-bba5-584475efaab6")
 	)
 	(segment
@@ -29806,7 +29942,7 @@
 		(end 125.53 59.403375)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(J6-Pin_4)")
+		(net "Net-(J5-Pin_4)")
 		(uuid "fbdf4ed6-2cd0-4756-8322-1737503db5d0")
 	)
 	(segment
@@ -29814,7 +29950,7 @@
 		(end 122.03 59.403375)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(J6-Pin_5)")
+		(net "Net-(J5-Pin_5)")
 		(uuid "1b10d508-f0ab-4ae0-b78f-37d29578c3ff")
 	)
 	(segment
@@ -29822,7 +29958,7 @@
 		(end 124.12 61.493375)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(J6-Pin_5)")
+		(net "Net-(J5-Pin_5)")
 		(uuid "e702a7a6-5f1a-47d5-8e9d-e7072d1ba168")
 	)
 	(segment
@@ -29830,7 +29966,7 @@
 		(end 118.53 59.403375)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(J6-Pin_6)")
+		(net "Net-(J5-Pin_6)")
 		(uuid "025225e9-03bf-46a1-a196-b1eaa453351d")
 	)
 	(segment
@@ -29838,7 +29974,7 @@
 		(end 120.6 61.473375)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(J6-Pin_6)")
+		(net "Net-(J5-Pin_6)")
 		(uuid "1c6d8e53-d637-4a7d-89a5-2dac65bd2870")
 	)
 	(segment
@@ -29846,7 +29982,7 @@
 		(end 120.6 70.5)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(J6-Pin_6)")
+		(net "Net-(J5-Pin_6)")
 		(uuid "2477e07a-1817-4461-9617-2dc998b033a6")
 	)
 	(segment
@@ -29854,7 +29990,7 @@
 		(end 135.65 97.8)
 		(width 0.5)
 		(layer "F.Cu")
-		(net "Net-(D4-A)")
+		(net "Net-(D2-A)")
 		(uuid "4af85376-d93f-4d19-a24d-5b2a9114d7f9")
 	)
 	(zone
@@ -29889,6 +30025,7 @@
 	)
 	(zone
 		(net "GND")
+		(locked yes)
 		(layers "F.Cu" "B.Cu")
 		(uuid "9d80e28b-c32c-4349-9498-e9d7e7ad521e")
 		(hatch edge 0.5)

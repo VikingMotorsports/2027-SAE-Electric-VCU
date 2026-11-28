@@ -4,9 +4,11 @@ Everything in this folder runs on the car's Raspberry Pi.
 
 | Folder            | Contents                                                                    |
 | ----------------- | --------------------------------------------------------------------------- |
-| `Driver_Display/` | Driver dashboard (PyQt / pygame). Reads CAN, publishes to MQTT. `pystart.sh` launches it |
-| `CAN_Interface/`  | Vulcan CAN adapter firmware, a sample CAN receiver, and systemd config for `can0` |
+| `Driver_Display/` | Driver dashboard (PyQt6). Reads CAN, publishes to MQTT. `start_dashboard.sh` launches it ([README](Driver_Display/README.md)) |
+| `CAN_Interface/`  | Vulcan CAN adapter firmware, `can0` config, and a sample CAN receiver ([README](CAN_Interface/README.md)) |
 | `MQTT_Test/`      | Test publisher that sends fake pedal data over MQTT                         |
+
+**Setting up a new Pi, in order:** [flash the SD card](#setting-up-a-new-sd-card-with-usb-gadget-mode) → [get it online](#getting-the-pi-online) → [software setup](#software-setup-mqtt-broker-and-driver-display). For each run at the car, see [At the Car](#at-the-car-each-run).
 
 The pit display (runs on the pit computer, **not** the Pi) lives in [`../Pit_Display`](../Pit_Display).
 
@@ -108,7 +110,7 @@ sudo nmtui
 # Or one line
 sudo nmcli dev wifi connect "<SSID>" password "<password>"
 
-# List saved connections (the driver display start script brings up "VCUWIFI")
+# List saved connections ("VCUWIFI" is the car's hotspot; start_dashboard.sh creates it)
 nmcli con show
 ```
 
@@ -166,7 +168,7 @@ Check it: `ss -ltn | grep 1883` should show `0.0.0.0:1883`.
 
 ### 4. Create the Python Environment
 
-`pystart.sh` expects a venv named `venv` inside `Driver_Display/` (git ignores it):
+`start_dashboard.sh` expects a venv named `venv` inside `Driver_Display/` (git ignores it):
 
 ```bash
 cd ~/Desktop/2027-SAE-Electric-VCU/Raspberry_Pi/Driver_Display
@@ -192,39 +194,38 @@ mosquitto_sub -h localhost -t pedal -v
 # pedal {"timestamp": 1795900444.18, "pedal_position": 1}
 ```
 
-### 6. Connect the Pit Display
+The pit display connects to this broker from the pit computer. Its setup is in [`Pit_Display/README.md`](../Pit_Display/README.md).
 
-The pit display (`../Pit_Display/Dashboard-V3.py`) runs on the **pit computer**, not the Pi. On the pit computer (Windows, PowerShell), from the `Pit_Display` folder, first-time setup:
+### 6. Set Up CAN (Vulcan Adapter)
 
-```powershell
-py -3.12 -m venv venv
-venv\Scripts\python -m pip install flask flask-socketio "paho-mqtt<2"
+Install `can-utils` and the `can0` config: see [`CAN_Interface/README.md`](CAN_Interface/README.md).
+
+```bash
+sudo apt install -y can-utils
 ```
 
-> Use `py -3.12` (a normal Python install), **not** a bare `python` that might be KiCad's bundled Python. Run `where python` to check.
+### 7. (Optional) Start the Dashboard at Boot
 
-Run it, then open **http://localhost:5000**:
+Install `vms-dashboard.service` so the hotspot and driver display start on power-up: see [`Driver_Display/README.md`](Driver_Display/README.md#starting-automatically-at-boot-vms-dashboardservice).
 
-```powershell
-$env:PI_IP = "10.12.194.1"      # optional, see the table below (default is 10.42.0.1)
-venv\Scripts\python Dashboard-V3.py
+---
+
+## At the Car (Each Run)
+
+**On the Pi.** If the boot service is installed, just power it on. Otherwise run:
+
+```bash
+~/Desktop/2027-SAE-Electric-VCU/Raspberry_Pi/Driver_Display/start_dashboard.sh
 ```
 
-Set the `PI_IP` environment variable to wherever the Pi is reachable:
+This turns on the **`VCUWIFI`** hotspot (password `vikingmotorsports`, Pi at `10.42.0.1`), waits for `can0`, and opens the driver display. Details: [`Driver_Display/README.md`](Driver_Display/README.md).
 
-| How the pit computer is connected            | `PI_IP`                         |
-| -------------------------------------------- | ------------------------------- |
-| Pi's hotspot (`VCUWIFI`), the race setup     | `10.42.0.1` (default)           |
-| USB-C cable (gadget mode)                    | `10.12.194.1`                   |
-| Same Wi-Fi network as the Pi                 | the Pi's IP (`hostname -I` on the Pi) |
+**On the pit computer:**
+1. Join the `VCUWIFI` Wi-Fi network.
+2. In `Pit_Display`, run `venv\Scripts\python Dashboard-V3.py` with no `PI_IP` set.
+3. Open **http://localhost:5000**.
 
-### MQTT Message Format
-
-Topic `pedal`, JSON payload. The keys must match what `Pit_Display/dashboard.js` reads:
-
-```json
-{"timestamp": 1795900444.18, "pedal_position": 37}
-```
+Details: [`Pit_Display/README.md`](../Pit_Display/README.md).
 
 ---
 

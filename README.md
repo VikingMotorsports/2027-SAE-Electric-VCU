@@ -76,11 +76,13 @@ The VCS is currently built around two **STM32C092** modules and a Raspberry Pi.
 
 ```text
 .
-├── Raspberry_Pi/           # Everything that runs on the car's Raspberry Pi (see its README for setup)
-│   ├── Driver_Display/     #   Driver dashboard (CAN → display, publishes MQTT)
+├── Raspberry_Pi/           # Everything that runs on the car's Raspberry Pi (setup guide in its README)
+│   ├── Driver_Display/     #   Driver dashboard (CAN → screen + MQTT), start script, boot service
 │   ├── CAN_Interface/      #   Vulcan CAN adapter firmware and can0 config
 │   └── MQTT_Test/          #   Test MQTT publisher
-├── Pit_Display/            # Remote pit dashboard (runs on the pit computer)
+├── Pit_Display/            # Remote pit dashboard: Flask web app on the pit computer
+│   ├── templates/          #   index.html
+│   ├── static/             #   dashboard.js, style.css
 │   └── MQTT_Test/          #   Test MQTT receiver
 ├── Developers_Guide/       # Development documentation
 ├── PCB/                  	# PCB and electrical design files
@@ -121,6 +123,15 @@ Motor Controller  Raspberry Pi
 ### MQTT
 
 The Raspberry Pi republishes selected CAN data over MQTT, allowing the pit crew to monitor vehicle information remotely.
+
+The Pi runs the Mosquitto broker and its own Wi-Fi hotspot (`VCUWIFI`, Pi at `10.42.0.1`). The pit computer joins the hotspot and runs the pit display, which subscribes to topic `pedal`.
+
+| Guide | What it covers |
+| ----- | -------------- |
+| [`Raspberry_Pi/README.md`](Raspberry_Pi/README.md) | New Pi setup (SD card, USB-C gadget mode, SSH/VNC, broker, Python env) and race-day steps |
+| [`Raspberry_Pi/Driver_Display/README.md`](Raspberry_Pi/Driver_Display/README.md) | Starting the driver display, the hotspot, the boot service |
+| [`Raspberry_Pi/CAN_Interface/README.md`](Raspberry_Pi/CAN_Interface/README.md) | Vulcan adapter, `can0` config, virtual CAN for testing |
+| [`Pit_Display/README.md`](Pit_Display/README.md) | Running the pit dashboard on the pit computer |
 
 ---
 

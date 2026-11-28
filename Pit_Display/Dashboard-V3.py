@@ -5,14 +5,17 @@ PSU Viking Motorsports | FSAE Electric 2027 | Telemetry System
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 QUICK START (how to run the dashboard):
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  1. Install dependencies (first time only):
-       pip install flask flask-socketio paho-mqtt
+  (Full instructions: Pit_Display/README.md)
 
-  2. Make sure you're connected to the same network
-     as the Raspberry Pi sending MQTT data (PI_IP_ADDRESS below).
+  1. Install dependencies (first time only, from this folder):
+       py -3.12 -m venv venv
+       venv\Scripts\python -m pip install flask flask-socketio "paho-mqtt<2"
+
+  2. Join the Pi's VCUWIFI hotspot (or set PI_IP, e.g.
+       $env:PI_IP = "10.12.194.1"   for the USB-C cable)
 
   3. Run this file:
-       python dashboard.py
+       venv\Scripts\python Dashboard-V3.py
 
   4. Open your browser and go to:
        http://localhost:5000
